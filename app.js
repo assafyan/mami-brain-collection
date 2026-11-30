@@ -16,12 +16,18 @@ function home(){
 
 function downloadButton(a){
  const d=a.download;if(!d||!d.bytes)return '';
- const bytes=d.publishedBytes||d.bytes,size=bytes>=1e9?(bytes/1e9).toFixed(2)+' GB':(bytes/1e6).toFixed(1)+' MB';
- const pending=d.kind==='pending',enabled=d.kind==='released'||(d.kind==='local-preview'&&local);
- const label=pending?'Download options for '+a.name+' — upload pending':enabled?'Download '+a.name:'Download unavailable for '+a.name;
+ const assets=d.assets||[],available=assets.length>0,bytes=d.publishedBytes||d.bytes;
+ const size=bytes>=1e9?(bytes/1e9).toFixed(2)+' GB':(bytes/1e6).toFixed(1)+' MB';
+ const label=available?'Download '+a.name:'Upload pending for '+a.name;
  const icon='<svg class="download-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 14v7h18v-7"/></svg>';
- const attrs=' class="download-button'+(pending?' is-pending':'')+'" aria-label="'+esc(label)+'" title="'+esc(label)+'"';
- return '<div class="card-download">'+(enabled||pending?'<a href="'+esc(d.url)+'"'+attrs+(d.kind==='local-preview'?' download':'')+'>':'<button disabled'+attrs+'>')+icon+'<span class="download-size">'+(pending?'~':'')+size+'</span>'+(enabled||pending?'</a>':'</button>')+'</div>';
+ const attrs=' class="download-button'+(!available?' is-pending':'')+'" aria-label="'+esc(label)+'" title="'+esc(label)+'"';
+ const open=assets.length===1?'<a href="'+esc(assets[0].url)+'" download'+attrs+'>':'<button type="button"'+attrs+(available?' data-download-animal="'+esc(a.id)+'"':' disabled')+'>';
+ return '<div class="card-download">'+open+icon+'<span class="download-size">'+(!available?'~':'')+size+'</span>'+(assets.length===1?'</a>':'</button>')+'</div>';
 }
-
+document.addEventListener('click',e=>{
+ const button=e.target.closest('[data-download-animal]');if(!button)return;
+ const a=C.animals.find(a=>a.id===button.dataset.downloadAnimal);if(!a)return;
+ let dialog=document.querySelector('#download-choose');if(!dialog){dialog=document.createElement('dialog');dialog.id='download-choose';document.body.append(dialog);}
+ dialog.innerHTML='<form method="dialog"><button class="close-dialog">Close</button></form><h2>'+esc(a.name)+'</h2>'+a.download.assets.map((x,i)=>'<a class="individual" download href="'+esc(x.url)+'">'+esc(x.specimenId)+(a.download.assets.filter(y=>y.specimenId===x.specimenId).length>1?' · Part '+(i+1):'')+' · '+(x.bytes/1e6).toFixed(1)+' MB</a>').join('');dialog.showModal();
+});
 home();document.querySelector('header nav').innerHTML='<a class="button secondary collection-download" href="downloads.html">Download collection</a>';
