@@ -604,7 +604,17 @@
       "animalId": "carnivora-blanfordfox",
       "specimenId": "sub-BlanfordFox1",
       "uncompressedBytes": 1026365289,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-blanfordfox--sub-BlanfordFox1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BlanfordFox1-3422def379/carnivora-blanfordfox--sub-BlanfordFox1.tar.gz",
+          "bytes": 1026249859,
+          "sha256": "624d1cdc4860946ff3d4da19af0fc065a02cb0663083d7920cd75c87d9025f18"
+        }
+      ],
+      "assetStem": "carnivora-blanfordfox--sub-BlanfordFox1",
+      "sourceFingerprint": "3422def3790a31591d23ce4c2a058b7b1db9e780d997f9a5731fec10457e5b62",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-BlanfordFox1-3422def379"
     }
   ]
 }
