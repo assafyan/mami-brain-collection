@@ -593,6 +593,18 @@
       "specimenId": "sub-Wolf4",
       "uncompressedBytes": 836941620,
       "assets": []
+    },
+    {
+      "animalId": "carnivora-asianotter",
+      "specimenId": "sub-AsianOtter1",
+      "uncompressedBytes": 1581580289,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-blanfordfox",
+      "specimenId": "sub-BlanfordFox1",
+      "uncompressedBytes": 1026365289,
+      "assets": []
     }
   ]
 }
