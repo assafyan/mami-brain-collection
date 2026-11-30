@@ -1,4 +1,4 @@
-# MaMI — Mammalian Brain Collection
+# MaMI — Mammalian Brain MRI Collection
 
 A natural history of brains.
 
