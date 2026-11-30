@@ -24,4 +24,4 @@ function downloadButton(a){
  return '<div class="card-download">'+(enabled||pending?'<a href="'+esc(d.url)+'"'+attrs+(d.kind==='local-preview'?' download':'')+'>':'<button disabled'+attrs+'>')+icon+'<span class="download-size">'+(pending?'~':'')+size+'</span>'+(enabled||pending?'</a>':'</button>')+'</div>';
 }
 
-home();document.querySelector('#collection').insertAdjacentHTML('afterbegin','<p><a class="button secondary" href="downloads.html">Download collection</a></p>');
+home();document.querySelector('header nav').innerHTML='<a class="button secondary collection-download" href="downloads.html">Download collection</a>';

@@ -42,4 +42,6 @@ body{font-family:'Segoe UI Variable','Segoe UI',system-ui,-apple-system,BlinkMac
 
 .collection-count{display:block;margin:20px 0 24px}.collection-count .legend-heading{margin-bottom:8px}.species-help{display:block;color:#627168;font-size:12px;line-height:1.6}
 
+header nav{flex-shrink:0}header .collection-download{white-space:nowrap;font-size:14px;padding:10px 16px}@media(max-width:600px){header{flex-wrap:wrap}header nav{margin-left:auto}header .collection-download{font-size:12px;padding:8px 12px}}
+
 .summary-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:20px}.scan-card{padding:18px;background:#eef1ed;border-radius:16px;min-width:0}.scan-card h2{font-size:16px}.scan-card small{overflow-wrap:anywhere}.scan-card canvas{width:100%;height:auto;background:#101820;display:block;border-radius:6px}.slice-controls{display:flex;gap:16px;flex-wrap:wrap;margin:20px 0}.slice-controls label{display:grid;gap:6px}.download-row{padding:18px 0;border-bottom:1px solid #ddd;overflow-wrap:anywhere}.download-row a{display:inline-block;margin:5px 12px 5px 0}.summary-status{font-size:13px;color:#627168}.no-model{margin-top:30px}
