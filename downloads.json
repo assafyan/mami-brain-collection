@@ -598,7 +598,17 @@
       "animalId": "carnivora-asianotter",
       "specimenId": "sub-AsianOtter1",
       "uncompressedBytes": 1581580289,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-asianotter--sub-AsianOtter1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-AsianOtter1-f743d6a34f/carnivora-asianotter--sub-AsianOtter1.tar.gz",
+          "bytes": 1581743124,
+          "sha256": "4c7ebaa0287d989b32d4e497726da7e216e0f34917d996ec9b9c3cc62e36080d"
+        }
+      ],
+      "assetStem": "carnivora-asianotter--sub-AsianOtter1",
+      "sourceFingerprint": "f743d6a34fa497d252a1494158f82a863ca5aa8b19c5b79f0240b0f11fb6c8e5",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-AsianOtter1-f743d6a34f"
     },
     {
       "animalId": "carnivora-blanfordfox",
