@@ -1,0 +1,588 @@
+{
+  "version": 1,
+  "status": "Processed research preview; scientific review ongoing.",
+  "packages": [
+    {
+      "animalId": "artiodactyla-addax",
+      "specimenId": "sub-scanAddax",
+      "uncompressedBytes": 479216615,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-lycaon-wolf",
+      "specimenId": "sub-Lycaon1",
+      "uncompressedBytes": 133921669,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-lycaon-wolf",
+      "specimenId": "sub-Lycaon2",
+      "uncompressedBytes": 1044272472,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-lycaon-wolf",
+      "specimenId": "sub-Lycaon3",
+      "uncompressedBytes": 596749745,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-bactriandeer",
+      "specimenId": "sub-scanBactrianDeer1",
+      "uncompressedBytes": 7438732880,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-bactriandeer",
+      "specimenId": "sub-scanBactrianDeer2",
+      "uncompressedBytes": 907950407,
+      "assets": []
+    },
+    {
+      "animalId": "bottlenose-dolphin",
+      "specimenId": "sub-BottleNoseDolphin1",
+      "uncompressedBytes": 8429366001,
+      "assets": []
+    },
+    {
+      "animalId": "bottlenose-dolphin",
+      "specimenId": "sub-BottleNoseDolphin2",
+      "uncompressedBytes": 6412845675,
+      "assets": []
+    },
+    {
+      "animalId": "carnivoa-brownbear",
+      "specimenId": "sub-BrownBear1",
+      "uncompressedBytes": 4699464790,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-caracal",
+      "specimenId": "sub-Caracal1",
+      "uncompressedBytes": 1436605067,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-cat",
+      "specimenId": "sub-Cat1",
+      "uncompressedBytes": 485427878,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-cat",
+      "specimenId": "sub-Cat2",
+      "uncompressedBytes": 531254488,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-cat",
+      "specimenId": "sub-Cat3",
+      "uncompressedBytes": 451965599,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-cat",
+      "specimenId": "sub-Cat4",
+      "uncompressedBytes": 456719300,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-cat",
+      "specimenId": "sub-Cat5",
+      "uncompressedBytes": 472009368,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-cat",
+      "specimenId": "sub-Cat6Coon",
+      "uncompressedBytes": 1061408421,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-chital",
+      "specimenId": "sub-scanChital1",
+      "uncompressedBytes": 427332105,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-chital",
+      "specimenId": "sub-scanChital2",
+      "uncompressedBytes": 466402562,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-nasua",
+      "specimenId": "sub-Nasua1",
+      "uncompressedBytes": 507820146,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-nasua",
+      "specimenId": "sub-Nasua2",
+      "uncompressedBytes": 499589471,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-nasua",
+      "specimenId": "sub-Nasua3",
+      "uncompressedBytes": 942754189,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-commonfox",
+      "specimenId": "sub-CommonFox1",
+      "uncompressedBytes": 7554368293,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-dikdik",
+      "specimenId": "sub-DikDik1",
+      "uncompressedBytes": 2019247448,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-dog",
+      "specimenId": "sub-Dog2Kalba",
+      "uncompressedBytes": 437160154,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-dog",
+      "specimenId": "sub-Dog3",
+      "uncompressedBytes": 489136843,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-dog",
+      "specimenId": "sub-Dog4",
+      "uncompressedBytes": 999494088,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-dog",
+      "specimenId": "sub-Dog5",
+      "uncompressedBytes": 493974249,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-dog",
+      "specimenId": "sub-Dog7SlokiDog",
+      "uncompressedBytes": 556342466,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-dog",
+      "specimenId": "sub-Dog8",
+      "uncompressedBytes": 1070873259,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-dog",
+      "specimenId": "sub-Dog1",
+      "uncompressedBytes": 1597880800,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-dog",
+      "specimenId": "sub-Dog6Boxer",
+      "uncompressedBytes": 539681148,
+      "assets": []
+    },
+    {
+      "animalId": "cow",
+      "specimenId": "sub-Cow1",
+      "uncompressedBytes": 8502458088,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-goat",
+      "specimenId": "sub-Goat1",
+      "uncompressedBytes": 448929863,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-goat",
+      "specimenId": "sub-Goat2",
+      "uncompressedBytes": 446909666,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-goat",
+      "specimenId": "sub-Goat3",
+      "uncompressedBytes": 553283437,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-eurootter",
+      "specimenId": "sub-EuroOtter1",
+      "uncompressedBytes": 1064965814,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-eurootter",
+      "specimenId": "sub-EuroOtter2",
+      "uncompressedBytes": 978276850,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-eurootter",
+      "specimenId": "sub-EuroOtter3",
+      "uncompressedBytes": 1587714473,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-fallowdeer",
+      "specimenId": "sub-FallowDeer1",
+      "uncompressedBytes": 459137355,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-fallowdeer",
+      "specimenId": "sub-FallowDeer2",
+      "uncompressedBytes": 459847576,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-fallowdeer",
+      "specimenId": "sub-FallowDeer3",
+      "uncompressedBytes": 471666711,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-fennekfox",
+      "specimenId": "sub-FennekFox1",
+      "uncompressedBytes": 1586822798,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-ferrert",
+      "specimenId": "sub-Ferret1F",
+      "uncompressedBytes": 508210216,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-ferrert",
+      "specimenId": "sub-Ferret3",
+      "uncompressedBytes": 880211681,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-ferrert",
+      "specimenId": "sub-Ferret4",
+      "uncompressedBytes": 446626811,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-ferrert",
+      "specimenId": "sub-Ferret2",
+      "uncompressedBytes": 933647688,
+      "assets": []
+    },
+    {
+      "animalId": "giraffe",
+      "specimenId": "sub-scanGiraffe1",
+      "uncompressedBytes": 6066449138,
+      "assets": []
+    },
+    {
+      "animalId": "giraffe",
+      "specimenId": "sub-scanGiraffe2",
+      "uncompressedBytes": 3433559302,
+      "assets": []
+    },
+    {
+      "animalId": "giraffe",
+      "specimenId": "sub-scanGiraffe3",
+      "uncompressedBytes": 2404717044,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-himalianbear",
+      "specimenId": "sub-HimalianBear1",
+      "uncompressedBytes": 6992163021,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-honeybadger",
+      "specimenId": "sub-HoneyBadger1",
+      "uncompressedBytes": 2237490124,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-hyaena",
+      "specimenId": "sub-Hyaena1",
+      "uncompressedBytes": 494384474,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-hyaena",
+      "specimenId": "sub-Hyaena2",
+      "uncompressedBytes": 492768385,
+      "assets": []
+    },
+    {
+      "animalId": "hyrax",
+      "specimenId": "sub-Hyrax2",
+      "uncompressedBytes": 457356904,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-indianhogdeer",
+      "specimenId": "sub-IndianHogDeer1",
+      "uncompressedBytes": 981701123,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-junglecat",
+      "specimenId": "sub-JungleCat1",
+      "uncompressedBytes": 497498681,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-lama",
+      "specimenId": "sub-Lama2",
+      "uncompressedBytes": 2990198627,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-lama",
+      "specimenId": "sub-Lama1",
+      "uncompressedBytes": 2358725078,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-meerkat",
+      "specimenId": "sub-Meerkat1",
+      "uncompressedBytes": 557162865,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-meerkat",
+      "specimenId": "sub-Meerkat2",
+      "uncompressedBytes": 432084412,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-meerkat",
+      "specimenId": "sub-Meerkat3",
+      "uncompressedBytes": 980464589,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-meerkat",
+      "specimenId": "sub-Meerkat4",
+      "uncompressedBytes": 841262326,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-meerkat",
+      "specimenId": "sub-Meerkat5",
+      "uncompressedBytes": 1114546815,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-mongoose",
+      "specimenId": "sub-Mongoose1",
+      "uncompressedBytes": 119629777,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-deer",
+      "specimenId": "sub-MountainGazella1",
+      "uncompressedBytes": 2936268534,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-deer",
+      "specimenId": "sub-MountainGazella2",
+      "uncompressedBytes": 477295535,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-capranubiana",
+      "specimenId": "sub-scanCapra1",
+      "uncompressedBytes": 936039135,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-capranubiana",
+      "specimenId": "sub-scanCapra2",
+      "uncompressedBytes": 488068200,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-capranubiana",
+      "specimenId": "sub-scanCapra3",
+      "uncompressedBytes": 2074099105,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-capranubiana",
+      "specimenId": "sub-scanCapra4",
+      "uncompressedBytes": 665705803,
+      "assets": []
+    },
+    {
+      "animalId": "oryx",
+      "specimenId": "sub-Oryx1",
+      "uncompressedBytes": 537668717,
+      "assets": []
+    },
+    {
+      "animalId": "oryx",
+      "specimenId": "sub-Oryx2",
+      "uncompressedBytes": 2312558394,
+      "assets": []
+    },
+    {
+      "animalId": "oryx",
+      "specimenId": "sub-Oryx3",
+      "uncompressedBytes": 939348180,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-peccary",
+      "specimenId": "sub-Peccary1",
+      "uncompressedBytes": 484649949,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-peccary",
+      "specimenId": "sub-Peccary2",
+      "uncompressedBytes": 1520600385,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-persianleopard",
+      "specimenId": "sub-PersianLeopard1",
+      "uncompressedBytes": 1095348358,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-persianleopard",
+      "specimenId": "sub-PersianLeopard2",
+      "uncompressedBytes": 497709558,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-porcine",
+      "specimenId": "sub-DomesticPig1",
+      "uncompressedBytes": 588636879,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-porcine",
+      "specimenId": "sub-DomesticPig2",
+      "uncompressedBytes": 497174836,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-porcine",
+      "specimenId": "sub-WildBoar1",
+      "uncompressedBytes": 449236686,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-porcine",
+      "specimenId": "sub-WildBoar2",
+      "uncompressedBytes": 1116530702,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-redpanda",
+      "specimenId": "sub-RedPanda1",
+      "uncompressedBytes": 877524586,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-sandcat",
+      "specimenId": "sub-SandCat1",
+      "uncompressedBytes": 959314914,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-sandcat",
+      "specimenId": "sub-SandCat2",
+      "uncompressedBytes": 1038820353,
+      "assets": []
+    },
+    {
+      "animalId": "sheep",
+      "specimenId": "sub-Sheep1",
+      "uncompressedBytes": 1612736907,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-dolphin-shortnose",
+      "specimenId": "sub-ShortNoseDolphin1",
+      "uncompressedBytes": 758853367,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-dolphin-stripped",
+      "specimenId": "sub-StrippedDolphin1",
+      "uncompressedBytes": 33586291084,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-dolphin-stripped",
+      "specimenId": "sub-StrippedDolphin2",
+      "uncompressedBytes": 15443047199,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-dolphin-stripped",
+      "specimenId": "sub-StrippedDolphin3",
+      "uncompressedBytes": 8657065185,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-dolphin-stripped",
+      "specimenId": "sub-StrippedDolphin4",
+      "uncompressedBytes": 3791044692,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-tomsongazelle",
+      "specimenId": "sub-TomsonGazelle1",
+      "uncompressedBytes": 535517865,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-tigris",
+      "specimenId": "sub-Tigris1",
+      "uncompressedBytes": 477097741,
+      "assets": []
+    },
+    {
+      "animalId": "artiodactyla-wilderbeest",
+      "specimenId": "sub-Wilderbeest1",
+      "uncompressedBytes": 5114751043,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-wolf",
+      "specimenId": "sub-Wolf1",
+      "uncompressedBytes": 1923768691,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-wolf",
+      "specimenId": "sub-Wolf2",
+      "uncompressedBytes": 2562571495,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-wolf",
+      "specimenId": "sub-Wolf3",
+      "uncompressedBytes": 472062139,
+      "assets": []
+    },
+    {
+      "animalId": "carnivora-wolf",
+      "specimenId": "sub-Wolf4",
+      "uncompressedBytes": 836941620,
+      "assets": []
+    }
+  ]
+}
