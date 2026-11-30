@@ -6,7 +6,17 @@
       "animalId": "artiodactyla-addax",
       "specimenId": "sub-scanAddax",
       "uncompressedBytes": 479216615,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-addax--sub-scanAddax.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/untagged-e180b3385f65d6735e52/artiodactyla-addax--sub-scanAddax.tar.gz",
+          "bytes": 479137900,
+          "sha256": "e64df7953a7b237844c1f5ee3a0cceebd90b0d5358003ece23e8657cc211b6a1"
+        }
+      ],
+      "assetStem": "artiodactyla-addax--sub-scanAddax",
+      "sourceFingerprint": "0445e453e5adf73358e07114e3b012618a8ee1b0eeb9779defeae8fe48723d98",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-scanAddax-0445e453e5"
     },
     {
       "animalId": "carnivora-lycaon-wolf",
