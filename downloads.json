@@ -1150,7 +1150,17 @@
       "animalId": "artiodactyla-peccary",
       "specimenId": "sub-Peccary1",
       "uncompressedBytes": 484649949,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-peccary--sub-Peccary1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Peccary1-919cdc73ce/artiodactyla-peccary--sub-Peccary1.tar.gz",
+          "bytes": 484632194,
+          "sha256": "aba41a4e54d45d2f98c50c483f776362e025b024b651cf738e1a5bb10cdfeb60"
+        }
+      ],
+      "assetStem": "artiodactyla-peccary--sub-Peccary1",
+      "sourceFingerprint": "919cdc73ce50b0a65ca38c76da6eea04d0b5b9bafc90fe02ba48a5f479dac345",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Peccary1-919cdc73ce"
     },
     {
       "animalId": "artiodactyla-peccary",
