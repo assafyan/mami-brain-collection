@@ -638,7 +638,17 @@
       "animalId": "carnivora-ferrert",
       "specimenId": "sub-Ferret4",
       "uncompressedBytes": 446626811,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-ferrert--sub-Ferret4.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Ferret4-32a50679bf/carnivora-ferrert--sub-Ferret4.tar.gz",
+          "bytes": 445088529,
+          "sha256": "af555cb9909a42d76db81185f8fd7783af7e548edb940e475eeea41ab1193250"
+        }
+      ],
+      "assetStem": "carnivora-ferrert--sub-Ferret4",
+      "sourceFingerprint": "32a50679bf7ac16a95c0360fe84d57e26da394f1507c764dd7b5dcfeb51203e7",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Ferret4-32a50679bf"
     },
     {
       "animalId": "carnivora-ferrert",
