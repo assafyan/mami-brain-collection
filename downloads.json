@@ -748,7 +748,35 @@
       "animalId": "carnivora-himalianbear",
       "specimenId": "sub-HimalianBear1",
       "uncompressedBytes": 6992163021,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-himalianbear--sub-HimalianBear1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-HimalianBear1-cf1b43fed7/carnivora-himalianbear--sub-HimalianBear1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "3b7a37676f1ac8894c0c42c17d8b1d0d62525e4a3c06377f48c796ff47d3a2df"
+        },
+        {
+          "name": "carnivora-himalianbear--sub-HimalianBear1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-HimalianBear1-cf1b43fed7/carnivora-himalianbear--sub-HimalianBear1.tar.gz.part002",
+          "bytes": 1900000000,
+          "sha256": "69b8cfc46bf0c8c6518381e1e2395534d66f432ee00e195f65e1e20f9f5f43ff"
+        },
+        {
+          "name": "carnivora-himalianbear--sub-HimalianBear1.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-HimalianBear1-cf1b43fed7/carnivora-himalianbear--sub-HimalianBear1.tar.gz.part003",
+          "bytes": 1900000000,
+          "sha256": "27782d44ec921fd454987892a4f33d08ac868fc610c569a47edea57ed2e6e440"
+        },
+        {
+          "name": "carnivora-himalianbear--sub-HimalianBear1.tar.gz.part004",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-HimalianBear1-cf1b43fed7/carnivora-himalianbear--sub-HimalianBear1.tar.gz.part004",
+          "bytes": 1274292118,
+          "sha256": "edfe6b84973e336f93390189737d3b3c8b995da75d1839d40d6600b17df0f6fc"
+        }
+      ],
+      "assetStem": "carnivora-himalianbear--sub-HimalianBear1",
+      "sourceFingerprint": "cf1b43fed7f4ad0b55705a16967f5aae89b4acd034a6fd754e3a60340d08b754",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-HimalianBear1-cf1b43fed7"
     },
     {
       "animalId": "carnivora-honeybadger",
