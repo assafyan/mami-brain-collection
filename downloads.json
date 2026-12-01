@@ -584,7 +584,17 @@
       "animalId": "artiodactyla-fallowdeer",
       "specimenId": "sub-FallowDeer3",
       "uncompressedBytes": 471666711,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-fallowdeer--sub-FallowDeer3.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-FallowDeer3-13f97512da/artiodactyla-fallowdeer--sub-FallowDeer3.tar.gz",
+          "bytes": 471613469,
+          "sha256": "11c264159d7b28b18013c6c1fbfe5544a3bcda3a8eea37ab0f8dd09d376170a4"
+        }
+      ],
+      "assetStem": "artiodactyla-fallowdeer--sub-FallowDeer3",
+      "sourceFingerprint": "13f97512dab11472a4216c09aaa3488c0e0017117e84c7322480174c5f4ccd52",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-FallowDeer3-13f97512da"
     },
     {
       "animalId": "carnivora-fennekfox",
