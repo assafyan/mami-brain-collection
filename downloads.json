@@ -1062,7 +1062,17 @@
       "animalId": "artiodactyla-capranubiana",
       "specimenId": "sub-scanCapra1",
       "uncompressedBytes": 936039135,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-capranubiana--sub-scanCapra1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-scanCapra1-260a15d804/artiodactyla-capranubiana--sub-scanCapra1.tar.gz",
+          "bytes": 935111003,
+          "sha256": "e7ff006018bdf2aff79be8845e5fa9b27bc62d7908b8c40b2af296b5df6eedfb"
+        }
+      ],
+      "assetStem": "artiodactyla-capranubiana--sub-scanCapra1",
+      "sourceFingerprint": "260a15d804ea58ea5352356ee1d2256d2ab3add5fae6b6fbbeea956587bd95ee",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-scanCapra1-260a15d804"
     },
     {
       "animalId": "artiodactyla-capranubiana",
