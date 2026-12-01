@@ -1046,7 +1046,17 @@
       "animalId": "artiodactyla-deer",
       "specimenId": "sub-MountainGazella2",
       "uncompressedBytes": 477295535,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-deer--sub-MountainGazella2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-MountainGazella2-55c28074e9/artiodactyla-deer--sub-MountainGazella2.tar.gz",
+          "bytes": 477238992,
+          "sha256": "d9bc3530a166c8e05fe91a9e790a60c81bf8678acb4452583f89da3062aad400"
+        }
+      ],
+      "assetStem": "artiodactyla-deer--sub-MountainGazella2",
+      "sourceFingerprint": "55c28074e96b5c572fa51df6d6a33b4803ae588692b1d90097051938ee15d9ef",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-MountainGazella2-55c28074e9"
     },
     {
       "animalId": "artiodactyla-capranubiana",
