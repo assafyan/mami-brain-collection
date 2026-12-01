@@ -704,7 +704,23 @@
       "animalId": "giraffe",
       "specimenId": "sub-scanGiraffe2",
       "uncompressedBytes": 3433559302,
-      "assets": []
+      "assets": [
+        {
+          "name": "giraffe--sub-scanGiraffe2.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-scanGiraffe2-6e7514d031/giraffe--sub-scanGiraffe2.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "958840e28c91b2dda1cdf2c3154ee067b6f28c46c37c690c7edd7e9b8bb55953"
+        },
+        {
+          "name": "giraffe--sub-scanGiraffe2.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-scanGiraffe2-6e7514d031/giraffe--sub-scanGiraffe2.tar.gz.part002",
+          "bytes": 1513053447,
+          "sha256": "7609bc9572c22f2213d5708a70fdea7011ac6bbfd7f3d88b59a74ba505777db1"
+        }
+      ],
+      "assetStem": "giraffe--sub-scanGiraffe2",
+      "sourceFingerprint": "6e7514d031b89bc07d387433ed9e5e4c8ee9e979d0d62027136d7615b13a6da6",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-scanGiraffe2-6e7514d031"
     },
     {
       "animalId": "giraffe",
