@@ -670,7 +670,35 @@
       "animalId": "giraffe",
       "specimenId": "sub-scanGiraffe1",
       "uncompressedBytes": 6066449138,
-      "assets": []
+      "assets": [
+        {
+          "name": "giraffe--sub-scanGiraffe1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-scanGiraffe1-a12e94b329/giraffe--sub-scanGiraffe1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "b1330a705b5bb76444f83a4edb679efbe733a99290b72f4f01ec64eabcdb2273"
+        },
+        {
+          "name": "giraffe--sub-scanGiraffe1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-scanGiraffe1-a12e94b329/giraffe--sub-scanGiraffe1.tar.gz.part002",
+          "bytes": 1900000000,
+          "sha256": "d9a9af8e14eecadf9ccfe1bb3b13d04d9ce83e27853762f98f615e2da0e06137"
+        },
+        {
+          "name": "giraffe--sub-scanGiraffe1.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-scanGiraffe1-a12e94b329/giraffe--sub-scanGiraffe1.tar.gz.part003",
+          "bytes": 1900000000,
+          "sha256": "5506cd26197253fbebc265ae4f2d6dd840dee45430e4a5c01bb22bc450debc19"
+        },
+        {
+          "name": "giraffe--sub-scanGiraffe1.tar.gz.part004",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-scanGiraffe1-a12e94b329/giraffe--sub-scanGiraffe1.tar.gz.part004",
+          "bytes": 341758206,
+          "sha256": "4e84a61c903159517d6a0e4000f414f37a654879e8b0c195ab1e78ea1d829228"
+        }
+      ],
+      "assetStem": "giraffe--sub-scanGiraffe1",
+      "sourceFingerprint": "a12e94b329f90d42b7cde3c7ad2c5b06557ea193a9da1a8bbf22efa852453919",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-scanGiraffe1-a12e94b329"
     },
     {
       "animalId": "giraffe",
