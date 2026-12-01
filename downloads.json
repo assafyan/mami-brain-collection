@@ -54,7 +54,17 @@
       "animalId": "carnivora-lycaon-wolf",
       "specimenId": "sub-Lycaon3",
       "uncompressedBytes": 596749745,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-lycaon-wolf--sub-Lycaon3.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Lycaon3-7489b3fff2/carnivora-lycaon-wolf--sub-Lycaon3.tar.gz",
+          "bytes": 596652349,
+          "sha256": "c6b8d04aff75829c78fc95a3f52787c7f507102c91851b3f88025d39ab97e0ea"
+        }
+      ],
+      "assetStem": "carnivora-lycaon-wolf--sub-Lycaon3",
+      "sourceFingerprint": "7489b3fff24d6e597ec147a425c65e06ee257e6e3503ca88757f1f35b9a40d9b",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Lycaon3-7489b3fff2"
     },
     {
       "animalId": "artiodactyla-bactriandeer",
