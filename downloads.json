@@ -214,7 +214,17 @@
       "animalId": "carnivora-nasua",
       "specimenId": "sub-Nasua1",
       "uncompressedBytes": 507820146,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-nasua--sub-Nasua1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Nasua1-b17f8ae86a/carnivora-nasua--sub-Nasua1.tar.gz",
+          "bytes": 507760743,
+          "sha256": "aed24c1d8daf5a37d5446cc34462c21eba47880e669a5a09780a3bbccc6f36ce"
+        }
+      ],
+      "assetStem": "carnivora-nasua--sub-Nasua1",
+      "sourceFingerprint": "b17f8ae86a1c554490b8940268d86193c345801291d5df4f3f99f3a1c08f1d81",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Nasua1-b17f8ae86a"
     },
     {
       "animalId": "carnivora-nasua",
