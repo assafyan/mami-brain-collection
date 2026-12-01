@@ -1262,7 +1262,17 @@
       "animalId": "artiodactyla-porcine",
       "specimenId": "sub-WildBoar2",
       "uncompressedBytes": 1116530702,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-porcine--sub-WildBoar2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-WildBoar2-7cdbd7547f/artiodactyla-porcine--sub-WildBoar2.tar.gz",
+          "bytes": 1116309379,
+          "sha256": "5c5a18aa3d992b6f014f05df53cb2e38dc1805c852c2bca27fd29d0ca2883bfd"
+        }
+      ],
+      "assetStem": "artiodactyla-porcine--sub-WildBoar2",
+      "sourceFingerprint": "7cdbd7547fefa833af488ba326af490d09412fc29febb1e57cb970665148aa22",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-WildBoar2-7cdbd7547f"
     },
     {
       "animalId": "carnivora-redpanda",
