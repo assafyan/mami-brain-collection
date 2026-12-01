@@ -356,7 +356,17 @@
       "animalId": "carnivora-dog",
       "specimenId": "sub-Dog5",
       "uncompressedBytes": 493974249,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-dog--sub-Dog5.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Dog5-a2b6318689/carnivora-dog--sub-Dog5.tar.gz",
+          "bytes": 493592698,
+          "sha256": "e6c6c5c7b3ab01b8a4c6d51b486c5332e341024b7f47cc9f63076c8e456d5c74"
+        }
+      ],
+      "assetStem": "carnivora-dog--sub-Dog5",
+      "sourceFingerprint": "a2b63186893dd9d09810e00b18f5fa3347cf87d97797b97f451341987f728fdd",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Dog5-a2b6318689"
     },
     {
       "animalId": "carnivora-dog",
