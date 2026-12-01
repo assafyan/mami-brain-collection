@@ -884,7 +884,23 @@
       "animalId": "artiodactyla-lama",
       "specimenId": "sub-Lama2",
       "uncompressedBytes": 2990198627,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-lama--sub-Lama2.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Lama2-539802ae43/artiodactyla-lama--sub-Lama2.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "e939050ce6af094bde91df4474af865a8fc2828df07109af4fd38c4b5039977a"
+        },
+        {
+          "name": "artiodactyla-lama--sub-Lama2.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Lama2-539802ae43/artiodactyla-lama--sub-Lama2.tar.gz.part002",
+          "bytes": 1086757326,
+          "sha256": "755e79636b34df2f9a4a224d240e6f9fcf8160a7854a69a36a8671ca4d67be15"
+        }
+      ],
+      "assetStem": "artiodactyla-lama--sub-Lama2",
+      "sourceFingerprint": "539802ae431d66d0648dd197452b2e54c8311f87b263865fa64590075b364c6d",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Lama2-539802ae43"
     },
     {
       "animalId": "artiodactyla-lama",
