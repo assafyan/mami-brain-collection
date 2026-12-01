@@ -22,7 +22,17 @@
       "animalId": "carnivora-lycaon-wolf",
       "specimenId": "sub-Lycaon1",
       "uncompressedBytes": 133921669,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-lycaon-wolf--sub-Lycaon1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Lycaon1-d1ba8ab110/carnivora-lycaon-wolf--sub-Lycaon1.tar.gz",
+          "bytes": 133523288,
+          "sha256": "ae3317821b01f6f4dbe9bf0a410ef2d7b4eb563308cbe1528791c32da14ee3d2"
+        }
+      ],
+      "assetStem": "carnivora-lycaon-wolf--sub-Lycaon1",
+      "sourceFingerprint": "d1ba8ab1105113e07680fb55c18f6c7c9316b783d172bb65f40d8fff7da49c51",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Lycaon1-d1ba8ab110"
     },
     {
       "animalId": "carnivora-lycaon-wolf",
