@@ -416,7 +416,41 @@
       "animalId": "cow",
       "specimenId": "sub-Cow1",
       "uncompressedBytes": 8502458088,
-      "assets": []
+      "assets": [
+        {
+          "name": "cow--sub-Cow1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Cow1-b7eacc7841/cow--sub-Cow1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "25febcd11dc5acb87a94671a8bf92afa0a22a69ae47450ba633074a7db2365fd"
+        },
+        {
+          "name": "cow--sub-Cow1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Cow1-b7eacc7841/cow--sub-Cow1.tar.gz.part002",
+          "bytes": 1900000000,
+          "sha256": "bac5bc5d18e13b52b99270fbdd9d90a02482b6b3e42a191e16059f11ad8e8684"
+        },
+        {
+          "name": "cow--sub-Cow1.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Cow1-b7eacc7841/cow--sub-Cow1.tar.gz.part003",
+          "bytes": 1900000000,
+          "sha256": "3d85abc6916b3ecb275124d9736c721acbf7ed88f1b4144e91cf92768da29285"
+        },
+        {
+          "name": "cow--sub-Cow1.tar.gz.part004",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Cow1-b7eacc7841/cow--sub-Cow1.tar.gz.part004",
+          "bytes": 1900000000,
+          "sha256": "fab37605897cef32ba656ac0cec212b65e01570b9db48b095c92404f76a368e9"
+        },
+        {
+          "name": "cow--sub-Cow1.tar.gz.part005",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Cow1-b7eacc7841/cow--sub-Cow1.tar.gz.part005",
+          "bytes": 872706973,
+          "sha256": "70251cbb613ad3df1ad8d8c60a8d67787c44eda67937c6f884980d70da04a06a"
+        }
+      ],
+      "assetStem": "cow--sub-Cow1",
+      "sourceFingerprint": "b7eacc78411251ef3f28c6960324d8440852d5ebefd5d0f607502c8e4f887bf0",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Cow1-b7eacc7841"
     },
     {
       "animalId": "artiodactyla-goat",
