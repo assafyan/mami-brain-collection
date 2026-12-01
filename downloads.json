@@ -118,7 +118,17 @@
       "animalId": "carnivora-cat",
       "specimenId": "sub-Cat3",
       "uncompressedBytes": 451965599,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-cat--sub-Cat3.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Cat3-56c0ef4af9/carnivora-cat--sub-Cat3.tar.gz",
+          "bytes": 451853153,
+          "sha256": "6c4027e2dad43933d12a84435a6ea15d883c1185254646c9bae6e41f630756a5"
+        }
+      ],
+      "assetStem": "carnivora-cat--sub-Cat3",
+      "sourceFingerprint": "56c0ef4af93a9e12bc1dcc76398431f4d58bd8079fc11054f9c0bae1df659c6d",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Cat3-56c0ef4af9"
     },
     {
       "animalId": "carnivora-cat",
