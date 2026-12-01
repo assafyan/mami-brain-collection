@@ -836,7 +836,17 @@
       "animalId": "hyrax",
       "specimenId": "sub-Hyrax2",
       "uncompressedBytes": 457356904,
-      "assets": []
+      "assets": [
+        {
+          "name": "hyrax--sub-Hyrax2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Hyrax2-9dcb8b1279/hyrax--sub-Hyrax2.tar.gz",
+          "bytes": 457147640,
+          "sha256": "6505991ca7629415b50b1350cdb9d9db4b226375faa4c6cb0b0b0f0eb9ce8817"
+        }
+      ],
+      "assetStem": "hyrax--sub-Hyrax2",
+      "sourceFingerprint": "9dcb8b127960b2fdd9f039390e32de70de29ea8780b578c13aeb29fdadbdc43b",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Hyrax2-9dcb8b1279"
     },
     {
       "animalId": "artiodactyla-indianhogdeer",
