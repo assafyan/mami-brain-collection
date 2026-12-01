@@ -654,7 +654,17 @@
       "animalId": "carnivora-ferrert",
       "specimenId": "sub-Ferret2",
       "uncompressedBytes": 933647688,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-ferrert--sub-Ferret2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Ferret2-03204772c2/carnivora-ferrert--sub-Ferret2.tar.gz",
+          "bytes": 933565783,
+          "sha256": "ec9f1832b96f49feb50ba7d133b6f1eede2f8fdf51f110522c7b11b2510a3244"
+        }
+      ],
+      "assetStem": "carnivora-ferrert--sub-Ferret2",
+      "sourceFingerprint": "03204772c2169b6c8d80edc9e16e0516f8633e259002310bc9b330ec34de647b",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Ferret2-03204772c2"
     },
     {
       "animalId": "giraffe",
