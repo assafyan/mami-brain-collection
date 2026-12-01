@@ -536,7 +536,17 @@
       "animalId": "carnivora-eurootter",
       "specimenId": "sub-EuroOtter3",
       "uncompressedBytes": 1587714473,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-eurootter--sub-EuroOtter3.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-EuroOtter3-65eb7d085c/carnivora-eurootter--sub-EuroOtter3.tar.gz",
+          "bytes": 1586613625,
+          "sha256": "4122f73f0256cdcd7980cafac568ba97a054ce54416ce610618c8ea93b97a38f"
+        }
+      ],
+      "assetStem": "carnivora-eurootter--sub-EuroOtter3",
+      "sourceFingerprint": "65eb7d085cc64574f0123893fc4e71853f121baa7578f3994f25c91663d40e11",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-EuroOtter3-65eb7d085c"
     },
     {
       "animalId": "artiodactyla-fallowdeer",
