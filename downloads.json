@@ -552,7 +552,17 @@
       "animalId": "artiodactyla-fallowdeer",
       "specimenId": "sub-FallowDeer1",
       "uncompressedBytes": 459137355,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-fallowdeer--sub-FallowDeer1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-FallowDeer1-371b29118b/artiodactyla-fallowdeer--sub-FallowDeer1.tar.gz",
+          "bytes": 459076398,
+          "sha256": "a48f5b6b61783ada60cdf76d9b6de5027d5167d2724cf5a2d7232edab0f5fa00"
+        }
+      ],
+      "assetStem": "artiodactyla-fallowdeer--sub-FallowDeer1",
+      "sourceFingerprint": "371b29118bcc41877e7e7fd27ffbcb7f046ab29ed7347036d3faf92e5f70768e",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-FallowDeer1-371b29118b"
     },
     {
       "animalId": "artiodactyla-fallowdeer",
