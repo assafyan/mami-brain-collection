@@ -1166,7 +1166,17 @@
       "animalId": "artiodactyla-peccary",
       "specimenId": "sub-Peccary2",
       "uncompressedBytes": 1520600385,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-peccary--sub-Peccary2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Peccary2-0304c5f1fa/artiodactyla-peccary--sub-Peccary2.tar.gz",
+          "bytes": 1519980696,
+          "sha256": "992d1bba14547acc90fbc7cf57d8fe781ccedfb81d98281911701a42e9f5c0a4"
+        }
+      ],
+      "assetStem": "artiodactyla-peccary--sub-Peccary2",
+      "sourceFingerprint": "0304c5f1fa9bd1bfd116677297894659ac711d4c5600a416f66af321cd7552e2",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Peccary2-0304c5f1fa"
     },
     {
       "animalId": "carnivora-persianleopard",
