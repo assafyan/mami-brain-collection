@@ -488,7 +488,17 @@
       "animalId": "artiodactyla-goat",
       "specimenId": "sub-Goat3",
       "uncompressedBytes": 553283437,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-goat--sub-Goat3.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Goat3-3f6f3ef302/artiodactyla-goat--sub-Goat3.tar.gz",
+          "bytes": 553187024,
+          "sha256": "9716651b14be37a0cd57eecb535dc7d95a9dd0c938b88809e14b99b72a5f49e7"
+        }
+      ],
+      "assetStem": "artiodactyla-goat--sub-Goat3",
+      "sourceFingerprint": "3f6f3ef302bc7271b5248877f22d3a730bd435b577949daea718e2c6ca8df701",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Goat3-3f6f3ef302"
     },
     {
       "animalId": "carnivora-eurootter",
