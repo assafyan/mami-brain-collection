@@ -1008,7 +1008,17 @@
       "animalId": "carnivora-mongoose",
       "specimenId": "sub-Mongoose1",
       "uncompressedBytes": 119629777,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-mongoose--sub-Mongoose1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Mongoose1-af693f7628/carnivora-mongoose--sub-Mongoose1.tar.gz",
+          "bytes": 119342708,
+          "sha256": "2178295aaab453eba51514ab4ab90bad1d0bfa2fdc493b92a99563f543a7c862"
+        }
+      ],
+      "assetStem": "carnivora-mongoose--sub-Mongoose1",
+      "sourceFingerprint": "af693f7628a2c1454ef46d389a0b90053a424be39c64e68cfbf0140b2d4403fb",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Mongoose1-af693f7628"
     },
     {
       "animalId": "artiodactyla-deer",
