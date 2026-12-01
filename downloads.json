@@ -166,7 +166,17 @@
       "animalId": "carnivora-cat",
       "specimenId": "sub-Cat6Coon",
       "uncompressedBytes": 1061408421,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-cat--sub-Cat6Coon.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Cat6Coon-8772324654/carnivora-cat--sub-Cat6Coon.tar.gz",
+          "bytes": 1061308395,
+          "sha256": "5261a6189eab5e45d1e3d642e3cf6daac9f0b96b535087594e0667e54d4393b0"
+        }
+      ],
+      "assetStem": "carnivora-cat--sub-Cat6Coon",
+      "sourceFingerprint": "87723246542dff68f1c0d2057599c37dfc304576f9935ee1cb97e7a736377a4d",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Cat6Coon-8772324654"
     },
     {
       "animalId": "artiodactyla-chital",
