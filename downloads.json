@@ -198,7 +198,17 @@
       "animalId": "artiodactyla-chital",
       "specimenId": "sub-scanChital2",
       "uncompressedBytes": 466402562,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-chital--sub-scanChital2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-scanChital2-ce031b10c9/artiodactyla-chital--sub-scanChital2.tar.gz",
+          "bytes": 466342531,
+          "sha256": "b4f29704eb5f5aea5a3bb87d110db8b0dec2795746b19ed4352876cadf117363"
+        }
+      ],
+      "assetStem": "artiodactyla-chital--sub-scanChital2",
+      "sourceFingerprint": "ce031b10c9bccaa632459ea18b561cd830a80ee3abf76e3e146a2a0f5150f766",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-scanChital2-ce031b10c9"
     },
     {
       "animalId": "carnivora-nasua",
