@@ -1198,7 +1198,17 @@
       "animalId": "carnivora-persianleopard",
       "specimenId": "sub-PersianLeopard2",
       "uncompressedBytes": 497709558,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-persianleopard--sub-PersianLeopard2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-PersianLeopard2-d175087afc/carnivora-persianleopard--sub-PersianLeopard2.tar.gz",
+          "bytes": 497240593,
+          "sha256": "f5e18c33140ab502c8723b09b94636dc1210c6ab0d5a814ba157251cd7dc6c06"
+        }
+      ],
+      "assetStem": "carnivora-persianleopard--sub-PersianLeopard2",
+      "sourceFingerprint": "d175087afc6009845f0a1dfec5868aaf9219d67db06edbbe71a24cc332b110d5",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-PersianLeopard2-d175087afc"
     },
     {
       "animalId": "artiodactyla-porcine",
