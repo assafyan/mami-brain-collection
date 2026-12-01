@@ -820,7 +820,17 @@
       "animalId": "carnivora-hyaena",
       "specimenId": "sub-Hyaena2",
       "uncompressedBytes": 492768385,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-hyaena--sub-Hyaena2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Hyaena2-f1b03e24c5/carnivora-hyaena--sub-Hyaena2.tar.gz",
+          "bytes": 492735430,
+          "sha256": "b1b003cc87fd26e06490fbf7e363fc35049d98b9c83d9b050f49cac3e76492af"
+        }
+      ],
+      "assetStem": "carnivora-hyaena--sub-Hyaena2",
+      "sourceFingerprint": "f1b03e24c5eca3f44e0978368a4c8921c5b2021749d6457bc42d57fe289e760f",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Hyaena2-f1b03e24c5"
     },
     {
       "animalId": "hyrax",
