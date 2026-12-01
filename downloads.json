@@ -472,7 +472,17 @@
       "animalId": "artiodactyla-goat",
       "specimenId": "sub-Goat2",
       "uncompressedBytes": 446909666,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-goat--sub-Goat2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Goat2-14c30b043f/artiodactyla-goat--sub-Goat2.tar.gz",
+          "bytes": 446735506,
+          "sha256": "618a9280d497f4023f878a3954d7909bcfc4a0ed1385f7d23b56df8b9839d50a"
+        }
+      ],
+      "assetStem": "artiodactyla-goat--sub-Goat2",
+      "sourceFingerprint": "14c30b043f6ca5357b3fa52b823d20ed7ac644adcd8c4e4a1dd6021384f36c9f",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Goat2-14c30b043f"
     },
     {
       "animalId": "artiodactyla-goat",
