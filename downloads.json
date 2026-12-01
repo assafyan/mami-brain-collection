@@ -868,7 +868,17 @@
       "animalId": "carnivora-junglecat",
       "specimenId": "sub-JungleCat1",
       "uncompressedBytes": 497498681,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-junglecat--sub-JungleCat1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-JungleCat1-34b1634d42/carnivora-junglecat--sub-JungleCat1.tar.gz",
+          "bytes": 497423533,
+          "sha256": "9cd31e21aa1cb56a55df8b5c057f350cd88c88736381dc8833c313c9beef98e5"
+        }
+      ],
+      "assetStem": "carnivora-junglecat--sub-JungleCat1",
+      "sourceFingerprint": "34b1634d426fb8f686277ddb4bbf820f9ce40495730069a3e12de65bcccfeb42",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-JungleCat1-34b1634d42"
     },
     {
       "animalId": "artiodactyla-lama",
