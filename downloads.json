@@ -1096,7 +1096,17 @@
       "animalId": "oryx",
       "specimenId": "sub-Oryx1",
       "uncompressedBytes": 537668717,
-      "assets": []
+      "assets": [
+        {
+          "name": "oryx--sub-Oryx1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Oryx1-947908ad7d/oryx--sub-Oryx1.tar.gz",
+          "bytes": 537660507,
+          "sha256": "9709eaaffc9a2d6e35a9ab69cfc579b5e29dbdfcdda3fa48d7593a5ce09773c7"
+        }
+      ],
+      "assetStem": "oryx--sub-Oryx1",
+      "sourceFingerprint": "947908ad7d3e30668fce7166975821418777a3d1631c052f3f71ba015fe9e561",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Oryx1-947908ad7d"
     },
     {
       "animalId": "oryx",
