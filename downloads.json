@@ -262,7 +262,35 @@
       "animalId": "carnivora-commonfox",
       "specimenId": "sub-CommonFox1",
       "uncompressedBytes": 7554368293,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-commonfox--sub-CommonFox1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-CommonFox1-98c9f63411/carnivora-commonfox--sub-CommonFox1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "e2ec4ca3b69c8b4b5192fdeaa14963b4d9520dcf455764dd347b429b56e0ee3c"
+        },
+        {
+          "name": "carnivora-commonfox--sub-CommonFox1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-CommonFox1-98c9f63411/carnivora-commonfox--sub-CommonFox1.tar.gz.part002",
+          "bytes": 1900000000,
+          "sha256": "c7d7555d13720b35631b4764c735d09cb6117fe8d7bee3c7d9bd0b0d91bf2bbe"
+        },
+        {
+          "name": "carnivora-commonfox--sub-CommonFox1.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-CommonFox1-98c9f63411/carnivora-commonfox--sub-CommonFox1.tar.gz.part003",
+          "bytes": 1900000000,
+          "sha256": "848d6a69f772703b074d39aedd45c74dc43197673c28d0e71f47218728a01be8"
+        },
+        {
+          "name": "carnivora-commonfox--sub-CommonFox1.tar.gz.part004",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-CommonFox1-98c9f63411/carnivora-commonfox--sub-CommonFox1.tar.gz.part004",
+          "bytes": 1848593026,
+          "sha256": "c430a279539c789b60293f8efbbca7e9b5d32ddab31832b4d6dcbdd34d864234"
+        }
+      ],
+      "assetStem": "carnivora-commonfox--sub-CommonFox1",
+      "sourceFingerprint": "98c9f63411c6c8d691948405ae380eef122d164a9c99cb81d35c62dd9fcc4acd",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-CommonFox1-98c9f63411"
     },
     {
       "animalId": "artiodactyla-dikdik",
