@@ -600,7 +600,17 @@
       "animalId": "carnivora-fennekfox",
       "specimenId": "sub-FennekFox1",
       "uncompressedBytes": 1586822798,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-fennekfox--sub-FennekFox1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-FennekFox1-8af9f22205/carnivora-fennekfox--sub-FennekFox1.tar.gz",
+          "bytes": 1585399194,
+          "sha256": "2199a92b5a5237e139c94e438dd0f293ec12fc8076439b9b726c9adc7adbe2a7"
+        }
+      ],
+      "assetStem": "carnivora-fennekfox--sub-FennekFox1",
+      "sourceFingerprint": "8af9f2220588182c0fdf044c184590409b20c804deca5a578b2f26027d4dedc0",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-FennekFox1-8af9f22205"
     },
     {
       "animalId": "carnivora-ferrert",
