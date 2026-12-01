@@ -1230,7 +1230,17 @@
       "animalId": "artiodactyla-porcine",
       "specimenId": "sub-DomesticPig2",
       "uncompressedBytes": 497174836,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-porcine--sub-DomesticPig2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-DomesticPig2-ce11310535/artiodactyla-porcine--sub-DomesticPig2.tar.gz",
+          "bytes": 496216057,
+          "sha256": "edfd5a72733881ac060e009c13fe8745c3fe7cedf8320e312dc6cf84d2306be0"
+        }
+      ],
+      "assetStem": "artiodactyla-porcine--sub-DomesticPig2",
+      "sourceFingerprint": "ce113105355fa5ea90e55a47835ec1074a43b5c4bcf93a9e711000543c4d492c",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-DomesticPig2-ce11310535"
     },
     {
       "animalId": "artiodactyla-porcine",
