@@ -1278,7 +1278,17 @@
       "animalId": "carnivora-redpanda",
       "specimenId": "sub-RedPanda1",
       "uncompressedBytes": 877524586,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-redpanda--sub-RedPanda1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-RedPanda1-f2e1a80b1b/carnivora-redpanda--sub-RedPanda1.tar.gz",
+          "bytes": 876901581,
+          "sha256": "34c245009fae041707c3bbf9de6d8d80ab3936a96698d90d5448294a75180166"
+        }
+      ],
+      "assetStem": "carnivora-redpanda--sub-RedPanda1",
+      "sourceFingerprint": "f2e1a80b1ba6674030652150265dc70060647614e7f1eccea56104050e7dab65",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-RedPanda1-f2e1a80b1b"
     },
     {
       "animalId": "carnivora-sandcat",
