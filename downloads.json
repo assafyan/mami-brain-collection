@@ -992,7 +992,17 @@
       "animalId": "carnivora-meerkat",
       "specimenId": "sub-Meerkat5",
       "uncompressedBytes": 1114546815,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-meerkat--sub-Meerkat5.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Meerkat5-4cf4ac9ee2/carnivora-meerkat--sub-Meerkat5.tar.gz",
+          "bytes": 1113598114,
+          "sha256": "d55ca76ba7e5bd87973df453b85328549b1cf166ec18b24088952430742f4739"
+        }
+      ],
+      "assetStem": "carnivora-meerkat--sub-Meerkat5",
+      "sourceFingerprint": "4cf4ac9ee2e84d1d8928fac95098dfddf50dc71fd5409ba8bd22f8ad3ecb4023",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Meerkat5-4cf4ac9ee2"
     },
     {
       "animalId": "carnivora-mongoose",
