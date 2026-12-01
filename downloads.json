@@ -960,7 +960,17 @@
       "animalId": "carnivora-meerkat",
       "specimenId": "sub-Meerkat3",
       "uncompressedBytes": 980464589,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-meerkat--sub-Meerkat3.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Meerkat3-40649c0250/carnivora-meerkat--sub-Meerkat3.tar.gz",
+          "bytes": 980373778,
+          "sha256": "c0122e95d5ed33bb22e3a13f17e96bdac01b1f2f70162e2be74b84f4390708a2"
+        }
+      ],
+      "assetStem": "carnivora-meerkat--sub-Meerkat3",
+      "sourceFingerprint": "40649c025094ff594017779839665fa980b72478778f827c7798e508b891a959",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Meerkat3-40649c0250"
     },
     {
       "animalId": "carnivora-meerkat",
