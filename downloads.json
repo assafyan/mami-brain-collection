@@ -1182,7 +1182,17 @@
       "animalId": "carnivora-persianleopard",
       "specimenId": "sub-PersianLeopard1",
       "uncompressedBytes": 1095348358,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-persianleopard--sub-PersianLeopard1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-PersianLeopard1-c8d1a283c7/carnivora-persianleopard--sub-PersianLeopard1.tar.gz",
+          "bytes": 1094788267,
+          "sha256": "62754e236c26e438137e8c6c33de3dcdb6cccaa03ceb1b41539d2a72ab5bd886"
+        }
+      ],
+      "assetStem": "carnivora-persianleopard--sub-PersianLeopard1",
+      "sourceFingerprint": "c8d1a283c7804adbc6e6a4e011edc80984e121bfd9b69af88a8793b372e1c00c",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-PersianLeopard1-c8d1a283c7"
     },
     {
       "animalId": "carnivora-persianleopard",
