@@ -1024,7 +1024,23 @@
       "animalId": "artiodactyla-deer",
       "specimenId": "sub-MountainGazella1",
       "uncompressedBytes": 2936268534,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-deer--sub-MountainGazella1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-MountainGazella1-4cf469cef0/artiodactyla-deer--sub-MountainGazella1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "fe2aa5c26f71ae9282414ee837c104fd15edcd94bf9e6d1b3ff369e2ec405868"
+        },
+        {
+          "name": "artiodactyla-deer--sub-MountainGazella1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-MountainGazella1-4cf469cef0/artiodactyla-deer--sub-MountainGazella1.tar.gz.part002",
+          "bytes": 1035997278,
+          "sha256": "dce7d3066720d9f81f043191775a99d50450c8ae674d01e22e5c34381329d79c"
+        }
+      ],
+      "assetStem": "artiodactyla-deer--sub-MountainGazella1",
+      "sourceFingerprint": "4cf469cef04a08692bb8bdadb90d0ced2fef4e8f61cfd918ae72e9e66b95d36e",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-MountainGazella1-4cf469cef0"
     },
     {
       "animalId": "artiodactyla-deer",
