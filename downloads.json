@@ -1294,7 +1294,17 @@
       "animalId": "carnivora-sandcat",
       "specimenId": "sub-SandCat1",
       "uncompressedBytes": 959314914,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-sandcat--sub-SandCat1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-SandCat1-42716918df/carnivora-sandcat--sub-SandCat1.tar.gz",
+          "bytes": 959215364,
+          "sha256": "97f01b1cdfaf6645f660f66cc05db091c09f903be048943cc645baa09aceaebc"
+        }
+      ],
+      "assetStem": "carnivora-sandcat--sub-SandCat1",
+      "sourceFingerprint": "42716918dfe6fccfd537205a9c4ff549d18deff4da4b373fa0fd1fa87bd26994",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-SandCat1-42716918df"
     },
     {
       "animalId": "carnivora-sandcat",
