@@ -1246,7 +1246,17 @@
       "animalId": "artiodactyla-porcine",
       "specimenId": "sub-WildBoar1",
       "uncompressedBytes": 449236686,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-porcine--sub-WildBoar1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-WildBoar1-1c9c4a3db2/artiodactyla-porcine--sub-WildBoar1.tar.gz",
+          "bytes": 449091824,
+          "sha256": "1aa4a92a75a97af463504332181e90614b0e05510a3694018f9c192ff2c046b9"
+        }
+      ],
+      "assetStem": "artiodactyla-porcine--sub-WildBoar1",
+      "sourceFingerprint": "1c9c4a3db2d92dbca51803aa12912fb59747cf0c918a403f80a61801a5d3f728",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-WildBoar1-1c9c4a3db2"
     },
     {
       "animalId": "artiodactyla-porcine",
