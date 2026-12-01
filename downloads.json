@@ -1134,7 +1134,17 @@
       "animalId": "oryx",
       "specimenId": "sub-Oryx3",
       "uncompressedBytes": 939348180,
-      "assets": []
+      "assets": [
+        {
+          "name": "oryx--sub-Oryx3.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Oryx3-8701285f8b/oryx--sub-Oryx3.tar.gz",
+          "bytes": 939304610,
+          "sha256": "75397c434ad56f08c3f909a5f52abd077ed9831e40c22c8088ab0cbc4d40da0b"
+        }
+      ],
+      "assetStem": "oryx--sub-Oryx3",
+      "sourceFingerprint": "8701285f8b2df8e4e9fc1b8101bc32b6bb4e91f52305a6e8e77a4f046c9fd362",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Oryx3-8701285f8b"
     },
     {
       "animalId": "artiodactyla-peccary",
