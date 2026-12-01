@@ -782,7 +782,23 @@
       "animalId": "carnivora-honeybadger",
       "specimenId": "sub-HoneyBadger1",
       "uncompressedBytes": 2237490124,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-honeybadger--sub-HoneyBadger1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-HoneyBadger1-39757508d5/carnivora-honeybadger--sub-HoneyBadger1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "cf0abf00fae055d74acb674fd69e213adc6714512a52ecf375ae2800aa5bca75"
+        },
+        {
+          "name": "carnivora-honeybadger--sub-HoneyBadger1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-HoneyBadger1-39757508d5/carnivora-honeybadger--sub-HoneyBadger1.tar.gz.part002",
+          "bytes": 336383121,
+          "sha256": "4e9b805a0a163ac3b8afba2bf6fff8b275fc6410cc9a942ed7ec7a207d591d22"
+        }
+      ],
+      "assetStem": "carnivora-honeybadger--sub-HoneyBadger1",
+      "sourceFingerprint": "39757508d5ea69d8de28144a6c8da359f3b71526d5ef9598c13e868deca0f4b0",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-HoneyBadger1-39757508d5"
     },
     {
       "animalId": "carnivora-hyaena",
