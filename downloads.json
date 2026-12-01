@@ -906,7 +906,23 @@
       "animalId": "artiodactyla-lama",
       "specimenId": "sub-Lama1",
       "uncompressedBytes": 2358725078,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-lama--sub-Lama1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Lama1-b856359d1a/artiodactyla-lama--sub-Lama1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "25d76792e8c696897ada74f1e3be2e6a7ae4b22ce16efd06a096a4f2dce5546d"
+        },
+        {
+          "name": "artiodactyla-lama--sub-Lama1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Lama1-b856359d1a/artiodactyla-lama--sub-Lama1.tar.gz.part002",
+          "bytes": 455317271,
+          "sha256": "96c05009566718588e0d71343106d27f52be10ea4320384a9e34f392b1c9eb7a"
+        }
+      ],
+      "assetStem": "artiodactyla-lama--sub-Lama1",
+      "sourceFingerprint": "b856359d1a50417642d2edca676edc734265dcdd5c071da2f09b85ca83ea0ef3",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Lama1-b856359d1a"
     },
     {
       "animalId": "carnivora-meerkat",
