@@ -182,7 +182,17 @@
       "animalId": "artiodactyla-chital",
       "specimenId": "sub-scanChital1",
       "uncompressedBytes": 427332105,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-chital--sub-scanChital1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-scanChital1-fd428a1fe7/artiodactyla-chital--sub-scanChital1.tar.gz",
+          "bytes": 427287699,
+          "sha256": "986ef302eb33051a67552bd186269ecbbcbe481a4a2992975375f8c639cad035"
+        }
+      ],
+      "assetStem": "artiodactyla-chital--sub-scanChital1",
+      "sourceFingerprint": "fd428a1fe7a342fbf243bd1813491b947dcba9c88b33a49adf3455e2bae774b9",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-scanChital1-fd428a1fe7"
     },
     {
       "animalId": "artiodactyla-chital",
