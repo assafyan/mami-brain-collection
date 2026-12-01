@@ -852,7 +852,17 @@
       "animalId": "artiodactyla-indianhogdeer",
       "specimenId": "sub-IndianHogDeer1",
       "uncompressedBytes": 981701123,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-indianhogdeer--sub-IndianHogDeer1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-IndianHogDeer1-c4025e5054/artiodactyla-indianhogdeer--sub-IndianHogDeer1.tar.gz",
+          "bytes": 981674012,
+          "sha256": "a716d795a44722644df702475876c30051e877389344b6d64288318493f181c5"
+        }
+      ],
+      "assetStem": "artiodactyla-indianhogdeer--sub-IndianHogDeer1",
+      "sourceFingerprint": "c4025e505423528655680d65f39f6dfe3a5594859501105019fb4ba5e66d675e",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-IndianHogDeer1-c4025e5054"
     },
     {
       "animalId": "carnivora-junglecat",
