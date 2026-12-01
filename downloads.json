@@ -520,7 +520,17 @@
       "animalId": "carnivora-eurootter",
       "specimenId": "sub-EuroOtter2",
       "uncompressedBytes": 978276850,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-eurootter--sub-EuroOtter2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-EuroOtter2-dbc0601442/carnivora-eurootter--sub-EuroOtter2.tar.gz",
+          "bytes": 978143437,
+          "sha256": "e595f5aee34e6cc013f7e24ed681f7da6986bf35a5d547fdb5ff12ccda22239b"
+        }
+      ],
+      "assetStem": "carnivora-eurootter--sub-EuroOtter2",
+      "sourceFingerprint": "dbc0601442de1234c07257123f2b6aac954608f7e096d54623774fe545467fff",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-EuroOtter2-dbc0601442"
     },
     {
       "animalId": "carnivora-eurootter",
