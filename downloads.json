@@ -726,7 +726,23 @@
       "animalId": "giraffe",
       "specimenId": "sub-scanGiraffe3",
       "uncompressedBytes": 2404717044,
-      "assets": []
+      "assets": [
+        {
+          "name": "giraffe--sub-scanGiraffe3.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-scanGiraffe3-92d903dcd5/giraffe--sub-scanGiraffe3.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "493116a84e4f17e7b0bd25de6336d79f9ab9bb28a7c77d159a01d5c357c32e6a"
+        },
+        {
+          "name": "giraffe--sub-scanGiraffe3.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-scanGiraffe3-92d903dcd5/giraffe--sub-scanGiraffe3.tar.gz.part002",
+          "bytes": 499283394,
+          "sha256": "d5a791b931676c82d0d2aeb63b4d9a18aa54ad56019c33bcbcacbe298479a9a9"
+        }
+      ],
+      "assetStem": "giraffe--sub-scanGiraffe3",
+      "sourceFingerprint": "92d903dcd59b1f3be23f45a4bba08813cc267697bd8e59a5751bc8dafe6ef6e6",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-scanGiraffe3-92d903dcd5"
     },
     {
       "animalId": "carnivora-himalianbear",
