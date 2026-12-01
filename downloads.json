@@ -296,7 +296,23 @@
       "animalId": "artiodactyla-dikdik",
       "specimenId": "sub-DikDik1",
       "uncompressedBytes": 2019247448,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-dikdik--sub-DikDik1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-DikDik1-667d6b9e05/artiodactyla-dikdik--sub-DikDik1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "77d59d7e3cab06fd9c722eb359e32972d3da3772d08b53b8d29560ceb9d12592"
+        },
+        {
+          "name": "artiodactyla-dikdik--sub-DikDik1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-DikDik1-667d6b9e05/artiodactyla-dikdik--sub-DikDik1.tar.gz.part002",
+          "bytes": 117341582,
+          "sha256": "9ca7d5b26b269b440bc28d7c6a9784b11f90dc278cb33f3d85bd698dc3fa45a7"
+        }
+      ],
+      "assetStem": "artiodactyla-dikdik--sub-DikDik1",
+      "sourceFingerprint": "667d6b9e051138366ca17af52f64ec33759cd4b73247ed01b5ba0eb46faf6d76",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-DikDik1-667d6b9e05"
     },
     {
       "animalId": "carnivora-dog",
