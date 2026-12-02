@@ -1332,7 +1332,17 @@
       "animalId": "artiodactyla-dolphin-shortnose",
       "specimenId": "sub-ShortNoseDolphin1",
       "uncompressedBytes": 758853367,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-dolphin-shortnose--sub-ShortNoseDolphin1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-ShortNoseDolphin1-0694eab726/artiodactyla-dolphin-shortnose--sub-ShortNoseDolphin1.tar.gz",
+          "bytes": 758439271,
+          "sha256": "583e6ab32404fbdaf6ea5153bcd65fdb2b8418340930ddc44682dcb816afd954"
+        }
+      ],
+      "assetStem": "artiodactyla-dolphin-shortnose--sub-ShortNoseDolphin1",
+      "sourceFingerprint": "0694eab7260c1afb56ea30813e9acc40dd47256b6321e44c478cc28c447244cc",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-ShortNoseDolphin1-0694eab726"
     },
     {
       "animalId": "artiodactyla-dolphin-stripped",
