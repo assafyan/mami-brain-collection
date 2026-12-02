@@ -2016,7 +2016,17 @@
       "animalId": "chiroptera-megaloglossus",
       "specimenId": "sub-Megaloglossus1",
       "uncompressedBytes": 334750027,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-megaloglossus--sub-Megaloglossus1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Megaloglossus1-33f7dfccad/chiroptera-megaloglossus--sub-Megaloglossus1.tar.gz",
+          "bytes": 334230950,
+          "sha256": "4f5373cf19f254967a146bf2817da7b7479719d5cecc55d82bc9efa106c70918"
+        }
+      ],
+      "assetStem": "chiroptera-megaloglossus--sub-Megaloglossus1",
+      "sourceFingerprint": "33f7dfccadb6f887ba80bd784c967697fcce37d9ae72ee42629720a87171cd11",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Megaloglossus1-33f7dfccad"
     },
     {
       "animalId": "chiroptera-minipterusscreibersii",
