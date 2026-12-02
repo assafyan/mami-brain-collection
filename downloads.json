@@ -1952,7 +1952,17 @@
       "animalId": "chiroptera-fruitbat",
       "specimenId": "sub-FruitBat4",
       "uncompressedBytes": 407029483,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-fruitbat--sub-FruitBat4.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-FruitBat4-ba3f9d6bca/chiroptera-fruitbat--sub-FruitBat4.tar.gz",
+          "bytes": 406886035,
+          "sha256": "f1092162cfcc38d9d20c5d5dd4aa912c25462bb76dd1333f43e9817c17941f47"
+        }
+      ],
+      "assetStem": "chiroptera-fruitbat--sub-FruitBat4",
+      "sourceFingerprint": "ba3f9d6bcab8993fb6161d34d2ff258f92fdf44fdb521dc5c26e4ebc5cf452e5",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-FruitBat4-ba3f9d6bca"
     },
     {
       "animalId": "chiroptera-fruitbat",
