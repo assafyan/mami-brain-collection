@@ -1792,7 +1792,17 @@
       "animalId": "chiroptera-bodenheimerpipistrelle",
       "specimenId": "sub-BodenheimerPipistrelle1",
       "uncompressedBytes": 899021625,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-bodenheimerpipistrelle--sub-BodenheimerPipistrelle1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BodenheimerPipistrelle1-436f910bb2/chiroptera-bodenheimerpipistrelle--sub-BodenheimerPipistrelle1.tar.gz",
+          "bytes": 897210909,
+          "sha256": "720015be265174e11441890c3ea1d89e6b9379a4ccfa8a16cf655bed0b9b4f19"
+        }
+      ],
+      "assetStem": "chiroptera-bodenheimerpipistrelle--sub-BodenheimerPipistrelle1",
+      "sourceFingerprint": "436f910bb2f4c36a0b51d264548698e0af0883df9565db2a5de1a1f2c33c3476",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-BodenheimerPipistrelle1-436f910bb2"
     },
     {
       "animalId": "chiroptera-carolliaperspicillata",
