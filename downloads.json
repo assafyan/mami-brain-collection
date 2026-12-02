@@ -1570,7 +1570,23 @@
       "animalId": "artiodactyla-dolphin-stripped",
       "specimenId": "sub-StrippedDolphin4",
       "uncompressedBytes": 3791044692,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-dolphin-stripped--sub-StrippedDolphin4.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-StrippedDolphin4-389df5240a/artiodactyla-dolphin-stripped--sub-StrippedDolphin4.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "8efdc633a8f9b99bb92eaf8f29fadcf9de12a639a912eb63ee3f54e169ce948c"
+        },
+        {
+          "name": "artiodactyla-dolphin-stripped--sub-StrippedDolphin4.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-StrippedDolphin4-389df5240a/artiodactyla-dolphin-stripped--sub-StrippedDolphin4.tar.gz.part002",
+          "bytes": 1887659253,
+          "sha256": "8b3dc565f8547ab66e58e2e32d461a8f1345d50dccee2df703a894e24790a732"
+        }
+      ],
+      "assetStem": "artiodactyla-dolphin-stripped--sub-StrippedDolphin4",
+      "sourceFingerprint": "389df5240ac05ac8579d538b16f867de2db18b036934e32f66ae32ed6cfaa694",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-StrippedDolphin4-389df5240a"
     },
     {
       "animalId": "artiodactyla-tomsongazelle",
