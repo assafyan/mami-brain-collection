@@ -2352,7 +2352,29 @@
       "animalId": "chiroptera-taphozoas",
       "specimenId": "sub-Taphozoas1",
       "uncompressedBytes": 4034453280,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-taphozoas--sub-Taphozoas1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Taphozoas1-0eaac0465a/chiroptera-taphozoas--sub-Taphozoas1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "c8c62f30ba78e065519cb4b2b0deb6d8bf5186fa38840c5e2ffd46aff6e76dab"
+        },
+        {
+          "name": "chiroptera-taphozoas--sub-Taphozoas1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Taphozoas1-0eaac0465a/chiroptera-taphozoas--sub-Taphozoas1.tar.gz.part002",
+          "bytes": 1900000000,
+          "sha256": "888cac523a77bd62bd448a227e8edd7e5617c4a6677e01dd6493e72c9218e26b"
+        },
+        {
+          "name": "chiroptera-taphozoas--sub-Taphozoas1.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Taphozoas1-0eaac0465a/chiroptera-taphozoas--sub-Taphozoas1.tar.gz.part003",
+          "bytes": 228909581,
+          "sha256": "e7ed6f0a3e35594e2285df8754c3d851554208aca6b277e67aaaaf21ace01986"
+        }
+      ],
+      "assetStem": "chiroptera-taphozoas--sub-Taphozoas1",
+      "sourceFingerprint": "0eaac0465a19cb53d92d5c91726da8d5dbfccfac438f83a8ef87eead04e7eaae",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Taphozoas1-0eaac0465a"
     },
     {
       "animalId": "chiroptera-asellia",
