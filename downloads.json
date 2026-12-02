@@ -2283,6 +2283,42 @@
       "assetStem": "chiroptera-vampirebat--sub-VampireBat2",
       "sourceFingerprint": "699ab6fe874ba95d4d7654a19d39044b6415ca044fbe1bbe6f72733b3fb00d4e",
       "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-VampireBat2-699ab6fe87"
+    },
+    {
+      "animalId": "chiroptera-eonycteris",
+      "specimenId": "sub-Eonycteris1",
+      "uncompressedBytes": 723851756,
+      "assets": []
+    },
+    {
+      "animalId": "chiroptera-fruitbat",
+      "specimenId": "sub-FruitBat3",
+      "uncompressedBytes": 485227088,
+      "assets": []
+    },
+    {
+      "animalId": "chiroptera-myotismyotis",
+      "specimenId": "sub-MyotisMyotis1",
+      "uncompressedBytes": 410377609,
+      "assets": []
+    },
+    {
+      "animalId": "chiroptera-rhinopoma",
+      "specimenId": "sub-Rhinopoma1",
+      "uncompressedBytes": 846829728,
+      "assets": []
+    },
+    {
+      "animalId": "chiroptera-taphozoas",
+      "specimenId": "sub-Taphozoas1",
+      "uncompressedBytes": 4034453280,
+      "assets": []
+    },
+    {
+      "animalId": "chiroptera-asellia",
+      "specimenId": "sub-Asellia2",
+      "uncompressedBytes": 1328493064,
+      "assets": []
     }
   ]
 }
