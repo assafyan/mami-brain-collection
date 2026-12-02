@@ -1840,7 +1840,17 @@
       "animalId": "chiroptera-chaerephonplicata",
       "specimenId": "sub-ChaerephonPlicata1",
       "uncompressedBytes": 406161377,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-chaerephonplicata--sub-ChaerephonPlicata1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-ChaerephonPlicata1-cee9c7d087/chiroptera-chaerephonplicata--sub-ChaerephonPlicata1.tar.gz",
+          "bytes": 405326046,
+          "sha256": "dbbd067c6c0416b890f11b9dd8da5448cee8ae9cd8900e8a1ce9995fcdf7d1da"
+        }
+      ],
+      "assetStem": "chiroptera-chaerephonplicata--sub-ChaerephonPlicata1",
+      "sourceFingerprint": "cee9c7d0870cf88b9de2b7ea467bbcc4e2cbd863f8ecda282d03b60494ac92de",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-ChaerephonPlicata1-cee9c7d087"
     },
     {
       "animalId": "chiroptera-cynopterusbrachyotis",
