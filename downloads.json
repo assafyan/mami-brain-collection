@@ -1888,7 +1888,17 @@
       "animalId": "chiroptera-eptesicus",
       "specimenId": "sub-Eptesicus1",
       "uncompressedBytes": 678430451,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-eptesicus--sub-Eptesicus1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Eptesicus1-3a7c695c85/chiroptera-eptesicus--sub-Eptesicus1.tar.gz",
+          "bytes": 664623864,
+          "sha256": "3fd6e14f882187bc96ded01f53204a0abd03d48143276a2721e2a3a6190a8d24"
+        }
+      ],
+      "assetStem": "chiroptera-eptesicus--sub-Eptesicus1",
+      "sourceFingerprint": "3a7c695c8557ad3e93c7d74f55177506643999530449bb5b014f99d4a36db74e",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Eptesicus1-3a7c695c85"
     },
     {
       "animalId": "chiroptera-eptesicus",
