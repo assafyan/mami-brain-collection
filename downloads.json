@@ -1776,7 +1776,17 @@
       "animalId": "chiroptera-asellia",
       "specimenId": "sub-Asellia1",
       "uncompressedBytes": 496985973,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-asellia--sub-Asellia1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Asellia1-c39b93eb21/chiroptera-asellia--sub-Asellia1.tar.gz",
+          "bytes": 496349375,
+          "sha256": "47b1a02489dbc0152d305e7d0518e91839640322e4fa326f3efe493dd27b5951"
+        }
+      ],
+      "assetStem": "chiroptera-asellia--sub-Asellia1",
+      "sourceFingerprint": "c39b93eb21f0904e89d92d91ad28e5f02bbb059e11ee6c3ddf1663083be3883b",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Asellia1-c39b93eb21"
     },
     {
       "animalId": "chiroptera-bodenheimerpipistrelle",
