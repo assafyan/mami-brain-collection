@@ -2336,7 +2336,17 @@
       "animalId": "chiroptera-rhinopoma",
       "specimenId": "sub-Rhinopoma1",
       "uncompressedBytes": 846829728,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-rhinopoma--sub-Rhinopoma1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Rhinopoma1-6f90ba452e/chiroptera-rhinopoma--sub-Rhinopoma1.tar.gz",
+          "bytes": 846350456,
+          "sha256": "9aff2cdc5f9d2e26cb58701b5429a543f3cbb9917b316f5c2bc2014da7b421f0"
+        }
+      ],
+      "assetStem": "chiroptera-rhinopoma--sub-Rhinopoma1",
+      "sourceFingerprint": "6f90ba452e59c01b72ef7ca226b548e4f5810d478080538a6ffd62c92b4614d4",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Rhinopoma1-6f90ba452e"
     },
     {
       "animalId": "chiroptera-taphozoas",
