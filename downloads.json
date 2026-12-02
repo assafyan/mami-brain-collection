@@ -1608,7 +1608,17 @@
       "animalId": "carnivora-tigris",
       "specimenId": "sub-Tigris1",
       "uncompressedBytes": 477097741,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-tigris--sub-Tigris1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Tigris1-46a63686e8/carnivora-tigris--sub-Tigris1.tar.gz",
+          "bytes": 476760073,
+          "sha256": "4433ae134d2c0088bc3499e2861cbef7021cee16ec3338700d743e9190a49efc"
+        }
+      ],
+      "assetStem": "carnivora-tigris--sub-Tigris1",
+      "sourceFingerprint": "46a63686e8eed4aa2d1c1606b35dae12549268bae342ec24b20ea99d18b797c1",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Tigris1-46a63686e8"
     },
     {
       "animalId": "artiodactyla-wilderbeest",
