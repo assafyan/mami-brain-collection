@@ -1856,7 +1856,17 @@
       "animalId": "chiroptera-cynopterusbrachyotis",
       "specimenId": "sub-CynopterusBrachyotis1",
       "uncompressedBytes": 513908058,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-cynopterusbrachyotis--sub-CynopterusBrachyotis1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-CynopterusBrachyotis1-f8eb406bf3/chiroptera-cynopterusbrachyotis--sub-CynopterusBrachyotis1.tar.gz",
+          "bytes": 513655067,
+          "sha256": "03726ef4c03ec1e0e5d07f1994b5d414d3e0932d08b324bc33628b825eb388dd"
+        }
+      ],
+      "assetStem": "chiroptera-cynopterusbrachyotis--sub-CynopterusBrachyotis1",
+      "sourceFingerprint": "f8eb406bf39cd08cb72d53269ca6921be6e6cd43abd1354f30b580983d064e9a",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-CynopterusBrachyotis1-f8eb406bf3"
     },
     {
       "animalId": "chiroptera-eonycteris",
