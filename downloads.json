@@ -2208,7 +2208,17 @@
       "animalId": "chiroptera-sturniralilium",
       "specimenId": "sub-SturniraLilium1",
       "uncompressedBytes": 445245593,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-sturniralilium--sub-SturniraLilium1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-SturniraLilium1-aa09edd546/chiroptera-sturniralilium--sub-SturniraLilium1.tar.gz",
+          "bytes": 445045106,
+          "sha256": "f2a557b3ca4890d5526692c582112b06b0e183dc6184f7844e81484933e66c95"
+        }
+      ],
+      "assetStem": "chiroptera-sturniralilium--sub-SturniraLilium1",
+      "sourceFingerprint": "aa09edd546fa1f1442324ae401c4debc6d74ddb2298d7dd87417f40e5e7db5a3",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-SturniraLilium1-aa09edd546"
     },
     {
       "animalId": "chiroptera-tadaridateniotis",
