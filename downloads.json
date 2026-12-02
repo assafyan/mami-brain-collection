@@ -2160,13 +2160,33 @@
       "animalId": "chiroptera-pkhulii",
       "specimenId": "sub-PKhulii4",
       "uncompressedBytes": 225194332,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-pkhulii--sub-PKhulii4.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-PKhulii4-a0f40d3acc/chiroptera-pkhulii--sub-PKhulii4.tar.gz",
+          "bytes": 224567590,
+          "sha256": "573ce33810ba42667e31e4d47993f8f47779b35ebca214f36856dd10bafed230"
+        }
+      ],
+      "assetStem": "chiroptera-pkhulii--sub-PKhulii4",
+      "sourceFingerprint": "a0f40d3acc7419b23a742ce568a6c643fde375d4d320671e5469d3cc924f79b1",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-PKhulii4-a0f40d3acc"
     },
     {
       "animalId": "chiroptera-pteropuslylei",
       "specimenId": "sub-PteropusLylei1",
       "uncompressedBytes": 1494273024,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-pteropuslylei--sub-PteropusLylei1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-PteropusLylei1-f8f81729c7/chiroptera-pteropuslylei--sub-PteropusLylei1.tar.gz",
+          "bytes": 1493075363,
+          "sha256": "63f4d654619645449de0c5a081ab7f05c3912f72fca57150b86c101605218c47"
+        }
+      ],
+      "assetStem": "chiroptera-pteropuslylei--sub-PteropusLylei1",
+      "sourceFingerprint": "f8f81729c76c85576eed283c0f7a4f7f1f8dcde6ab7189627c2c4326a67325aa",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-PteropusLylei1-f8f81729c7"
     },
     {
       "animalId": "chiroptera-rhinolophus",
