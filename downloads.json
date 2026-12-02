@@ -2288,7 +2288,17 @@
       "animalId": "chiroptera-eonycteris",
       "specimenId": "sub-Eonycteris1",
       "uncompressedBytes": 723851756,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-eonycteris--sub-Eonycteris1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Eonycteris1-f7d3752753/chiroptera-eonycteris--sub-Eonycteris1.tar.gz",
+          "bytes": 723144368,
+          "sha256": "467b19c981104c3582f46e99f633bac9c1e70b7ba1e913b9125ccba5b2fcccf4"
+        }
+      ],
+      "assetStem": "chiroptera-eonycteris--sub-Eonycteris1",
+      "sourceFingerprint": "f7d375275302eb46388b860da304c03a8b73eff704fcd3ca8692142b73d27374",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Eonycteris1-f7d3752753"
     },
     {
       "animalId": "chiroptera-fruitbat",
