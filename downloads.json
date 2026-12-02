@@ -2000,7 +2000,17 @@
       "animalId": "chiroptera-hipparmiger",
       "specimenId": "sub-HippArmiger1",
       "uncompressedBytes": 418457707,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-hipparmiger--sub-HippArmiger1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-HippArmiger1-144d1f3ddd/chiroptera-hipparmiger--sub-HippArmiger1.tar.gz",
+          "bytes": 418300786,
+          "sha256": "28a88aa5bd7cf6b19a39b667ac41cb6675876ddd3dc18499d8e60faf8bcacb5f"
+        }
+      ],
+      "assetStem": "chiroptera-hipparmiger--sub-HippArmiger1",
+      "sourceFingerprint": "144d1f3ddd1c5c9f47beb81efe92fc3520562cddeb8cce0d6d4bfd9a674a957a",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-HippArmiger1-144d1f3ddd"
     },
     {
       "animalId": "chiroptera-megaloglossus",
