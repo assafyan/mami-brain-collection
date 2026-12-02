@@ -2320,7 +2320,17 @@
       "animalId": "chiroptera-myotismyotis",
       "specimenId": "sub-MyotisMyotis1",
       "uncompressedBytes": 410377609,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-myotismyotis--sub-MyotisMyotis1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-MyotisMyotis1-3a33904760/chiroptera-myotismyotis--sub-MyotisMyotis1.tar.gz",
+          "bytes": 410241637,
+          "sha256": "bf776652a8d7e8df5ff759ed9562bec807633ba9fba0ba6846e59623c60609d8"
+        }
+      ],
+      "assetStem": "chiroptera-myotismyotis--sub-MyotisMyotis1",
+      "sourceFingerprint": "3a33904760efb62b60f63c51f87bb9adc62cb19bb4784bf28b06f8d20e4fb435",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-MyotisMyotis1-3a33904760"
     },
     {
       "animalId": "chiroptera-rhinopoma",
