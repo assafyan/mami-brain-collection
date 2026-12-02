@@ -2240,7 +2240,17 @@
       "animalId": "chiroptera-tadaridateniotis",
       "specimenId": "sub-TadaridaTeniotis2",
       "uncompressedBytes": 392603404,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-tadaridateniotis--sub-TadaridaTeniotis2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-TadaridaTeniotis2-c85e14fda1/chiroptera-tadaridateniotis--sub-TadaridaTeniotis2.tar.gz",
+          "bytes": 391993712,
+          "sha256": "4be5b6e9e89f190e797e822a8785118289f9498bade39649089f9bdfa220f314"
+        }
+      ],
+      "assetStem": "chiroptera-tadaridateniotis--sub-TadaridaTeniotis2",
+      "sourceFingerprint": "c85e14fda1c802ce0ef84b011af92102f74586e774ed9e5bf2b43a38b10b8885",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-TadaridaTeniotis2-c85e14fda1"
     },
     {
       "animalId": "chiroptera-vampirebat",
