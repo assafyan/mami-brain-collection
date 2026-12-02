@@ -1624,7 +1624,29 @@
       "animalId": "artiodactyla-wilderbeest",
       "specimenId": "sub-Wilderbeest1",
       "uncompressedBytes": 5114751043,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-wilderbeest--sub-Wilderbeest1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Wilderbeest1-acd0084faa/artiodactyla-wilderbeest--sub-Wilderbeest1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "2b9582c84c4f5f29eb99ea6db685c93c531cf9ab6d37c5f2b9142c22e8950947"
+        },
+        {
+          "name": "artiodactyla-wilderbeest--sub-Wilderbeest1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Wilderbeest1-acd0084faa/artiodactyla-wilderbeest--sub-Wilderbeest1.tar.gz.part002",
+          "bytes": 1900000000,
+          "sha256": "ae14f2b7a78afe2a29d35d52857b5b83d5bad64078bf9f902ff365f4eb681c9e"
+        },
+        {
+          "name": "artiodactyla-wilderbeest--sub-Wilderbeest1.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Wilderbeest1-acd0084faa/artiodactyla-wilderbeest--sub-Wilderbeest1.tar.gz.part003",
+          "bytes": 1297893743,
+          "sha256": "b34c8bf8167a15cc51a9b0bba804594f2e403c18f9f4903fabc166e8cc500ce5"
+        }
+      ],
+      "assetStem": "artiodactyla-wilderbeest--sub-Wilderbeest1",
+      "sourceFingerprint": "acd0084faaa459795cb6b8214fb0dc6344a40dd4c1e6c157fc1d8cdc3ae94e66",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Wilderbeest1-acd0084faa"
     },
     {
       "animalId": "carnivora-wolf",
