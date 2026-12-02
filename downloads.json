@@ -1760,7 +1760,17 @@
       "animalId": "chiroptera-artibeusjamacian",
       "specimenId": "sub-ArtibeusJamacian1",
       "uncompressedBytes": 1125844153,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-artibeusjamacian--sub-ArtibeusJamacian1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-ArtibeusJamacian1-8ff0542945/chiroptera-artibeusjamacian--sub-ArtibeusJamacian1.tar.gz",
+          "bytes": 1125304810,
+          "sha256": "079f785066d7985e0644a4eb496fba13aa8f535e746c5e49a7dd5195c21b7c26"
+        }
+      ],
+      "assetStem": "chiroptera-artibeusjamacian--sub-ArtibeusJamacian1",
+      "sourceFingerprint": "8ff0542945e2316d394c6f6046000fd5fc6e242282332830deb97838e8f29c7c",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-ArtibeusJamacian1-8ff0542945"
     },
     {
       "animalId": "chiroptera-asellia",
