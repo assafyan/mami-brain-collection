@@ -2032,7 +2032,17 @@
       "animalId": "chiroptera-minipterusscreibersii",
       "specimenId": "sub-MinipterusScreibersii1",
       "uncompressedBytes": 392741943,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-minipterusscreibersii--sub-MinipterusScreibersii1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-MinipterusScreibersii1-a9de9fdf38/chiroptera-minipterusscreibersii--sub-MinipterusScreibersii1.tar.gz",
+          "bytes": 392602172,
+          "sha256": "c0a3e6ede3afb3608615281a7b8a69edfecba771280be84a6ee7e4c4d22fed24"
+        }
+      ],
+      "assetStem": "chiroptera-minipterusscreibersii--sub-MinipterusScreibersii1",
+      "sourceFingerprint": "a9de9fdf38b974b8098da2d51da404696cc739b2599818d7c87b94be6686d081",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-MinipterusScreibersii1-a9de9fdf38"
     },
     {
       "animalId": "chiroptera-myotisemarginatus",
