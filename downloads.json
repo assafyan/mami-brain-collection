@@ -1712,7 +1712,17 @@
       "animalId": "carnivora-wolf",
       "specimenId": "sub-Wolf4",
       "uncompressedBytes": 836941620,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-wolf--sub-Wolf4.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Wolf4-621483505d/carnivora-wolf--sub-Wolf4.tar.gz",
+          "bytes": 836542056,
+          "sha256": "868979753951613011ed312df4af7d5e21469eb20b7fab5e3e760b1fd53131b0"
+        }
+      ],
+      "assetStem": "carnivora-wolf--sub-Wolf4",
+      "sourceFingerprint": "621483505d0d348683c4db613faada8549765951b5309608a4c9faa8d937ff1f",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Wolf4-621483505d"
     },
     {
       "animalId": "carnivora-asianotter",
