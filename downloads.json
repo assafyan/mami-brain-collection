@@ -1824,7 +1824,17 @@
       "animalId": "chiroptera-carolliaperspicillata",
       "specimenId": "sub-CarolliaPerspicillata2",
       "uncompressedBytes": 403021721,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-carolliaperspicillata--sub-CarolliaPerspicillata2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-CarolliaPerspicillata2-b2ea87c81c/chiroptera-carolliaperspicillata--sub-CarolliaPerspicillata2.tar.gz",
+          "bytes": 402899756,
+          "sha256": "4b904ce5fd548d0084587c8982666e1b60962df330f872e14cfe1b3d7a0ccbbc"
+        }
+      ],
+      "assetStem": "chiroptera-carolliaperspicillata--sub-CarolliaPerspicillata2",
+      "sourceFingerprint": "b2ea87c81c51da8c0f6f156bc6467a1314fb2dd305908aefb7fd3e36690532d6",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-CarolliaPerspicillata2-b2ea87c81c"
     },
     {
       "animalId": "chiroptera-chaerephonplicata",
