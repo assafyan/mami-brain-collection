@@ -2380,7 +2380,17 @@
       "animalId": "chiroptera-asellia",
       "specimenId": "sub-Asellia2",
       "uncompressedBytes": 1328493064,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-asellia--sub-Asellia2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Asellia2-6911de291a/chiroptera-asellia--sub-Asellia2.tar.gz",
+          "bytes": 1320854408,
+          "sha256": "a7e05c0cd75864a2d700f73765b601aa340444d97e186d4792f7bc6bf120a079"
+        }
+      ],
+      "assetStem": "chiroptera-asellia--sub-Asellia2",
+      "sourceFingerprint": "6911de291a0585913c26d38b7e08718542bf5be4c22995422b6ac1a487c02490",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Asellia2-6911de291a"
     }
   ]
 }
