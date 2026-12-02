@@ -2048,7 +2048,17 @@
       "animalId": "chiroptera-myotisemarginatus",
       "specimenId": "sub-MyotisEmarginatus1",
       "uncompressedBytes": 349446163,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-myotisemarginatus--sub-MyotisEmarginatus1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-MyotisEmarginatus1-9ac4d994a7/chiroptera-myotisemarginatus--sub-MyotisEmarginatus1.tar.gz",
+          "bytes": 349206600,
+          "sha256": "76a1fe32af4b20ea1b2c2d8834618890c9653909d0b9b2b5cbf13ae8efc26fa7"
+        }
+      ],
+      "assetStem": "chiroptera-myotisemarginatus--sub-MyotisEmarginatus1",
+      "sourceFingerprint": "9ac4d994a70e4c4451d3dc37be703c774ce8e927fefacb2a8916f42d9a4ed938",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-MyotisEmarginatus1-9ac4d994a7"
     },
     {
       "animalId": "chiroptera-myotisnattereri",
