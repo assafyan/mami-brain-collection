@@ -1592,7 +1592,17 @@
       "animalId": "artiodactyla-tomsongazelle",
       "specimenId": "sub-TomsonGazelle1",
       "uncompressedBytes": 535517865,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-tomsongazelle--sub-TomsonGazelle1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-TomsonGazelle1-d693cd04c6/artiodactyla-tomsongazelle--sub-TomsonGazelle1.tar.gz",
+          "bytes": 535171322,
+          "sha256": "88b422e2340e631a31e2d40a62ff6caf17a0261dc060c86d6a1ab8939aecaa39"
+        }
+      ],
+      "assetStem": "artiodactyla-tomsongazelle--sub-TomsonGazelle1",
+      "sourceFingerprint": "d693cd04c6894419fda383941453eeeeaf9f4742865ee8037b05737bc374caf8",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-TomsonGazelle1-d693cd04c6"
     },
     {
       "animalId": "carnivora-tigris",
