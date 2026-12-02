@@ -2192,7 +2192,17 @@
       "animalId": "chiroptera-rhinolophus",
       "specimenId": "sub-Rhinolophus1",
       "uncompressedBytes": 687552868,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-rhinolophus--sub-Rhinolophus1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Rhinolophus1-0c94c08769/chiroptera-rhinolophus--sub-Rhinolophus1.tar.gz",
+          "bytes": 681240258,
+          "sha256": "3e34a6ea23c7af83869293dde7b3fa693537aaae500ce231cae08e0cd034d06b"
+        }
+      ],
+      "assetStem": "chiroptera-rhinolophus--sub-Rhinolophus1",
+      "sourceFingerprint": "0c94c0876940cd869c3f296a110f491fe62bbf65f61040ffe21add26d98dc15c",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Rhinolophus1-0c94c08769"
     },
     {
       "animalId": "chiroptera-sturniralilium",
