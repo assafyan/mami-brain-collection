@@ -2224,7 +2224,17 @@
       "animalId": "chiroptera-tadaridateniotis",
       "specimenId": "sub-TadaridaTeniotis1",
       "uncompressedBytes": 436847726,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-tadaridateniotis--sub-TadaridaTeniotis1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-TadaridaTeniotis1-548287cf2d/chiroptera-tadaridateniotis--sub-TadaridaTeniotis1.tar.gz",
+          "bytes": 436694517,
+          "sha256": "ea76758670dabcef46071d1ba8ebee083777d15eb91c48fe1863da733301b685"
+        }
+      ],
+      "assetStem": "chiroptera-tadaridateniotis--sub-TadaridaTeniotis1",
+      "sourceFingerprint": "548287cf2d7a869516607888fb4d3e202422f6edad2f48eaacd694ff359ffff5",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-TadaridaTeniotis1-548287cf2d"
     },
     {
       "animalId": "chiroptera-tadaridateniotis",
