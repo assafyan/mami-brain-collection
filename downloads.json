@@ -1872,7 +1872,17 @@
       "animalId": "chiroptera-eonycteris",
       "specimenId": "sub-Eonycteris2",
       "uncompressedBytes": 415215142,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-eonycteris--sub-Eonycteris2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Eonycteris2-0f849577a8/chiroptera-eonycteris--sub-Eonycteris2.tar.gz",
+          "bytes": 415074330,
+          "sha256": "547c5eee74a9750560d319cec60c518647afda6d2250765711a672c2805d625b"
+        }
+      ],
+      "assetStem": "chiroptera-eonycteris--sub-Eonycteris2",
+      "sourceFingerprint": "0f849577a8b972a0ec11c7aba085f0ab920aa98081373a1cd1218db9a63c10c4",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Eonycteris2-0f849577a8"
     },
     {
       "animalId": "chiroptera-eptesicus",
