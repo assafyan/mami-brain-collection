@@ -2304,7 +2304,17 @@
       "animalId": "chiroptera-fruitbat",
       "specimenId": "sub-FruitBat3",
       "uncompressedBytes": 485227088,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-fruitbat--sub-FruitBat3.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-FruitBat3-da6e425c17/chiroptera-fruitbat--sub-FruitBat3.tar.gz",
+          "bytes": 484377060,
+          "sha256": "1e88a45723f29c8921738a188706397170c1a0dad25872f0cbe0b7aeb2d8a2b6"
+        }
+      ],
+      "assetStem": "chiroptera-fruitbat--sub-FruitBat3",
+      "sourceFingerprint": "da6e425c17780a2b19976737851a325d19ca495da15e4e96bc7b7fdfce23538f",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-FruitBat3-da6e425c17"
     },
     {
       "animalId": "chiroptera-myotismyotis",
