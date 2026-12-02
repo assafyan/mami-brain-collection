@@ -1652,7 +1652,23 @@
       "animalId": "carnivora-wolf",
       "specimenId": "sub-Wolf1",
       "uncompressedBytes": 1923768691,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-wolf--sub-Wolf1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Wolf1-17f6c9079e/carnivora-wolf--sub-Wolf1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "236395df2eed2c60ec0449180dcd5104df1c7b87f6aa5acec50e29e4951d99e9"
+        },
+        {
+          "name": "carnivora-wolf--sub-Wolf1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Wolf1-17f6c9079e/carnivora-wolf--sub-Wolf1.tar.gz.part002",
+          "bytes": 23278535,
+          "sha256": "056b526777089fb41bf5242190175dfb8a44d02d2b355a8936f3a3712672ceaf"
+        }
+      ],
+      "assetStem": "carnivora-wolf--sub-Wolf1",
+      "sourceFingerprint": "17f6c9079e143a48beac466bc76f56e7af505450f5c79bcf0c21ffab73e5a950",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Wolf1-17f6c9079e"
     },
     {
       "animalId": "carnivora-wolf",
