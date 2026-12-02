@@ -2128,7 +2128,17 @@
       "animalId": "chiroptera-pkhulii",
       "specimenId": "sub-PKhulii2",
       "uncompressedBytes": 422874389,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-pkhulii--sub-PKhulii2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-PKhulii2-8744a460c4/chiroptera-pkhulii--sub-PKhulii2.tar.gz",
+          "bytes": 421303891,
+          "sha256": "9b93e40551d396ec6445c6073e64da374da2f5a42e5a69512cdb3e6a73ffc476"
+        }
+      ],
+      "assetStem": "chiroptera-pkhulii--sub-PKhulii2",
+      "sourceFingerprint": "8744a460c458e24504ad060ce973b56d40f2ce061064ab2061785421403f804d",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-PKhulii2-8744a460c4"
     },
     {
       "animalId": "chiroptera-pkhulii",
