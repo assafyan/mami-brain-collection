@@ -2256,7 +2256,17 @@
       "animalId": "chiroptera-vampirebat",
       "specimenId": "sub-VampireBat1",
       "uncompressedBytes": 494436008,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-vampirebat--sub-VampireBat1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-VampireBat1-38f8d65c4d/chiroptera-vampirebat--sub-VampireBat1.tar.gz",
+          "bytes": 494123293,
+          "sha256": "f0eedad666cfe6065a95a038f2f551a89f66ac5249de1f968b06dbc59c4256ba"
+        }
+      ],
+      "assetStem": "chiroptera-vampirebat--sub-VampireBat1",
+      "sourceFingerprint": "38f8d65c4deb1268d75b85b4f34c807a4a20940b3e3c52435115a731a79aecbb",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-VampireBat1-38f8d65c4d"
     },
     {
       "animalId": "chiroptera-vampirebat",
