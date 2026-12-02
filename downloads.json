@@ -2064,7 +2064,17 @@
       "animalId": "chiroptera-myotisnattereri",
       "specimenId": "sub-MyotisNattereri1",
       "uncompressedBytes": 1609445680,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-myotisnattereri--sub-MyotisNattereri1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-MyotisNattereri1-7b9bc89b60/chiroptera-myotisnattereri--sub-MyotisNattereri1.tar.gz",
+          "bytes": 1608216394,
+          "sha256": "79cbf567c77b14a74ba26de3f493f6bb11251581e551b48eda8a0e52d24a199d"
+        }
+      ],
+      "assetStem": "chiroptera-myotisnattereri--sub-MyotisNattereri1",
+      "sourceFingerprint": "7b9bc89b60b8a2bee27bec33f62ee8515ecfaa0b893a9bea307178a6ecf8ba96",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-MyotisNattereri1-7b9bc89b60"
     },
     {
       "animalId": "chiroptera-myotisvivesi",
