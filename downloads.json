@@ -1904,7 +1904,17 @@
       "animalId": "chiroptera-eptesicus",
       "specimenId": "sub-Eptesicus2",
       "uncompressedBytes": 458469561,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-eptesicus--sub-Eptesicus2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Eptesicus2-53be5dea54/chiroptera-eptesicus--sub-Eptesicus2.tar.gz",
+          "bytes": 446033658,
+          "sha256": "6422a1c08cd350b25a636d0b8ec4505dd0b8e6118202d6b2e7fdda345ff5ee74"
+        }
+      ],
+      "assetStem": "chiroptera-eptesicus--sub-Eptesicus2",
+      "sourceFingerprint": "53be5dea54984ec8a7c412fbacd100d8cdceb8136db7f74ce0bf0f9541458dfe",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Eptesicus2-53be5dea54"
     },
     {
       "animalId": "chiroptera-fruitbat",
