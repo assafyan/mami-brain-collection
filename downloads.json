@@ -2080,7 +2080,17 @@
       "animalId": "chiroptera-myotisvivesi",
       "specimenId": "sub-MyotisVivesi1",
       "uncompressedBytes": 419564900,
-      "assets": []
+      "assets": [
+        {
+          "name": "chiroptera-myotisvivesi--sub-MyotisVivesi1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-MyotisVivesi1-cc910d586e/chiroptera-myotisvivesi--sub-MyotisVivesi1.tar.gz",
+          "bytes": 419370692,
+          "sha256": "e5782fe5b116a26e040613dc43699c44da9febb50f2352fd3e8efca449addd77"
+        }
+      ],
+      "assetStem": "chiroptera-myotisvivesi--sub-MyotisVivesi1",
+      "sourceFingerprint": "cc910d586efeaedad1468a1ed2d5660e9bf31daf7eeba8588f117195c78d2284",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-MyotisVivesi1-cc910d586e"
     },
     {
       "animalId": "chiroptera-myotisvivesi",
