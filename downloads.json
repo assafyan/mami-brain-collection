@@ -94,7 +94,29 @@
       "animalId": "carnivoa-brownbear",
       "specimenId": "sub-BrownBear1",
       "uncompressedBytes": 4699464790,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivoa-brownbear--sub-BrownBear1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BrownBear1-004ddbc068/carnivoa-brownbear--sub-BrownBear1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "99520ad0da262cd07e7ff33ad14b2db37665eb80aaac94bfe931ddac734cab0f"
+        },
+        {
+          "name": "carnivoa-brownbear--sub-BrownBear1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BrownBear1-004ddbc068/carnivoa-brownbear--sub-BrownBear1.tar.gz.part002",
+          "bytes": 1900000000,
+          "sha256": "48c07ec7887cfdde2c883468cfbe6117c1f66d94e25b2a3830c286db28c171a3"
+        },
+        {
+          "name": "carnivoa-brownbear--sub-BrownBear1.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BrownBear1-004ddbc068/carnivoa-brownbear--sub-BrownBear1.tar.gz.part003",
+          "bytes": 895895788,
+          "sha256": "980778fe8857d73c6dd238e5fc46e16e04d5645e8b127115d8c580f61cbfebc6"
+        }
+      ],
+      "assetStem": "carnivoa-brownbear--sub-BrownBear1",
+      "sourceFingerprint": "004ddbc0680c30e43c3146deb320efc69859d09cc2049bafbdbb9ff9e157a5f7",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-BrownBear1-004ddbc068"
     },
     {
       "animalId": "carnivora-caracal",
