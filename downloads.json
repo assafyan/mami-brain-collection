@@ -100,7 +100,17 @@
       "animalId": "carnivora-caracal",
       "specimenId": "sub-Caracal1",
       "uncompressedBytes": 1436605067,
-      "assets": []
+      "assets": [
+        {
+          "name": "carnivora-caracal--sub-Caracal1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Caracal1-28005e6fa8/carnivora-caracal--sub-Caracal1.tar.gz",
+          "bytes": 1435642621,
+          "sha256": "021b02aec4a48d3654ded3dc980b73ba7aa9877dca602babce8d0f54f1a96dcf"
+        }
+      ],
+      "assetStem": "carnivora-caracal--sub-Caracal1",
+      "sourceFingerprint": "28005e6fa84c74ceebe26164e3a0562bba683833633cf769a53d9ed845634eb3",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Caracal1-28005e6fa8"
     },
     {
       "animalId": "carnivora-cat",
