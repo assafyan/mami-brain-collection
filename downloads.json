@@ -110,7 +110,41 @@
       "animalId": "bottlenose-dolphin",
       "specimenId": "sub-BottleNoseDolphin1",
       "uncompressedBytes": 8429366001,
-      "assets": []
+      "assets": [
+        {
+          "name": "bottlenose-dolphin--sub-BottleNoseDolphin1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BottleNoseDolphin1-ed10eedf57/bottlenose-dolphin--sub-BottleNoseDolphin1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "ea1b8cef2ba86f599e67f8601b82760dec5e0814636b203fb4fdee49f6d57125"
+        },
+        {
+          "name": "bottlenose-dolphin--sub-BottleNoseDolphin1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BottleNoseDolphin1-ed10eedf57/bottlenose-dolphin--sub-BottleNoseDolphin1.tar.gz.part002",
+          "bytes": 1900000000,
+          "sha256": "d579e3015f02e8849c7d848a3b859364a527dde2991a775b4d18316e4c78de8e"
+        },
+        {
+          "name": "bottlenose-dolphin--sub-BottleNoseDolphin1.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BottleNoseDolphin1-ed10eedf57/bottlenose-dolphin--sub-BottleNoseDolphin1.tar.gz.part003",
+          "bytes": 1900000000,
+          "sha256": "313b9e9dbdb578dfbbc532ef0083a6875574aee8b095880b433ecb37d6d6ed33"
+        },
+        {
+          "name": "bottlenose-dolphin--sub-BottleNoseDolphin1.tar.gz.part004",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BottleNoseDolphin1-ed10eedf57/bottlenose-dolphin--sub-BottleNoseDolphin1.tar.gz.part004",
+          "bytes": 1900000000,
+          "sha256": "a052a76481c2a40e6216a192f34b2bda823e026b2644984908abf1d5d7d8fe89"
+        },
+        {
+          "name": "bottlenose-dolphin--sub-BottleNoseDolphin1.tar.gz.part005",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BottleNoseDolphin1-ed10eedf57/bottlenose-dolphin--sub-BottleNoseDolphin1.tar.gz.part005",
+          "bytes": 787620314,
+          "sha256": "472ecc9a7c0fc2747546150f5278f9f2afdd420ae71001a51f9c2c956490813f"
+        }
+      ],
+      "assetStem": "bottlenose-dolphin--sub-BottleNoseDolphin1",
+      "sourceFingerprint": "ed10eedf57ec1e79f9cd9b28690b38ff59bd20c9f3fe78a76c724602c7ee74e8",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-BottleNoseDolphin1-ed10eedf57"
     },
     {
       "animalId": "bottlenose-dolphin",
