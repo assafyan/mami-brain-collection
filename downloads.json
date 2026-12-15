@@ -1356,7 +1356,17 @@
       "animalId": "sheep",
       "specimenId": "sub-Sheep1",
       "uncompressedBytes": 1612736907,
-      "assets": []
+      "assets": [
+        {
+          "name": "sheep--sub-Sheep1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Sheep1-53adc34ec9/sheep--sub-Sheep1.tar.gz",
+          "bytes": 1611860389,
+          "sha256": "98ee001b83941e0987cf4142974474dcded9947ca483dd359756b02dcfe348c0"
+        }
+      ],
+      "assetStem": "sheep--sub-Sheep1",
+      "sourceFingerprint": "53adc34ec9cf4fd4c58ddc6e353f107c0c9a68884a1a13f69eb32e1d0ee435a0",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Sheep1-53adc34ec9"
     },
     {
       "animalId": "artiodactyla-dolphin-shortnose",
