@@ -70,7 +70,35 @@
       "animalId": "artiodactyla-bactriandeer",
       "specimenId": "sub-scanBactrianDeer1",
       "uncompressedBytes": 7438732880,
-      "assets": []
+      "assets": [
+        {
+          "name": "artiodactyla-bactriandeer--sub-scanBactrianDeer1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-scanBactrianDeer1-5c77802f8c/artiodactyla-bactriandeer--sub-scanBactrianDeer1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "a195bde8d7fec806a3070239b6e528840b6b88d75341403bb309601a23c4332c"
+        },
+        {
+          "name": "artiodactyla-bactriandeer--sub-scanBactrianDeer1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-scanBactrianDeer1-5c77802f8c/artiodactyla-bactriandeer--sub-scanBactrianDeer1.tar.gz.part002",
+          "bytes": 1900000000,
+          "sha256": "5c4434983e3b5de023cfa9d258b4f36300cb6b0ef32c4d2aea83121185927762"
+        },
+        {
+          "name": "artiodactyla-bactriandeer--sub-scanBactrianDeer1.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-scanBactrianDeer1-5c77802f8c/artiodactyla-bactriandeer--sub-scanBactrianDeer1.tar.gz.part003",
+          "bytes": 1900000000,
+          "sha256": "66ca3d5c1e607a1a366b20a2961a2c9d1dc3fba584b7552251374588f86cda48"
+        },
+        {
+          "name": "artiodactyla-bactriandeer--sub-scanBactrianDeer1.tar.gz.part004",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-scanBactrianDeer1-5c77802f8c/artiodactyla-bactriandeer--sub-scanBactrianDeer1.tar.gz.part004",
+          "bytes": 1739901171,
+          "sha256": "870fd96f513548f25a140132e6423955ed29e0d3d7127a6edb71e771321bb98e"
+        }
+      ],
+      "assetStem": "artiodactyla-bactriandeer--sub-scanBactrianDeer1",
+      "sourceFingerprint": "5c77802f8c173913a10b158d6c740e9deabee610991ad47769967f3c9d364e88",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-scanBactrianDeer1-5c77802f8c"
     },
     {
       "animalId": "artiodactyla-bactriandeer",
