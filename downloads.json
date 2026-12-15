@@ -88,7 +88,35 @@
       "animalId": "bottlenose-dolphin",
       "specimenId": "sub-BottleNoseDolphin2",
       "uncompressedBytes": 6412845675,
-      "assets": []
+      "assets": [
+        {
+          "name": "bottlenose-dolphin--sub-BottleNoseDolphin2.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BottleNoseDolphin2-a7014b0ba3/bottlenose-dolphin--sub-BottleNoseDolphin2.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "4da787373baf6e44778f3aae4b182f8c1bba3ba6568c53a469cc3158df40c5c9"
+        },
+        {
+          "name": "bottlenose-dolphin--sub-BottleNoseDolphin2.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BottleNoseDolphin2-a7014b0ba3/bottlenose-dolphin--sub-BottleNoseDolphin2.tar.gz.part002",
+          "bytes": 1900000000,
+          "sha256": "7e16c430bb6fd191ef9f7278a1191da66d1efce0a30347d0f32a2f0331ad3f99"
+        },
+        {
+          "name": "bottlenose-dolphin--sub-BottleNoseDolphin2.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BottleNoseDolphin2-a7014b0ba3/bottlenose-dolphin--sub-BottleNoseDolphin2.tar.gz.part003",
+          "bytes": 1900000000,
+          "sha256": "cb713c1ab805fcc6475c466135d31f58b6c4c203434f13c0f0af6620dc5050a4"
+        },
+        {
+          "name": "bottlenose-dolphin--sub-BottleNoseDolphin2.tar.gz.part004",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BottleNoseDolphin2-a7014b0ba3/bottlenose-dolphin--sub-BottleNoseDolphin2.tar.gz.part004",
+          "bytes": 696117776,
+          "sha256": "2f55dbb700b3b834451b69361c951c772bf7d6134b4548ed1a9245d7e1ee43a0"
+        }
+      ],
+      "assetStem": "bottlenose-dolphin--sub-BottleNoseDolphin2",
+      "sourceFingerprint": "a7014b0ba3fc48ad83ea262f6afdeab973f9af2431620c2acb57a35f4fc70ed5",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-BottleNoseDolphin2-a7014b0ba3"
     },
     {
       "animalId": "carnivoa-brownbear",
