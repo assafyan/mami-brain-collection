@@ -2747,6 +2747,29 @@
       ],
       "uncompressedBytes": 1581029754,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "perissodactyla-zebra",
+      "specimenId": "sub-Zebra1",
+      "assetStem": "perissodactyla-zebra--sub-Zebra1",
+      "sourceFingerprint": "e0b05263b838213cc6dbed44e4dc3ba564a56f4f01a12cc911291c2415290d04",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Zebra1-e0b05263b8",
+      "assets": [
+        {
+          "name": "perissodactyla-zebra--sub-Zebra1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Zebra1-e0b05263b8/perissodactyla-zebra--sub-Zebra1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "c638acaf26bb7a2c9bb1453d39bf534b68dc4db02e2dff0dd18a687fcccbaea3"
+        },
+        {
+          "name": "perissodactyla-zebra--sub-Zebra1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Zebra1-e0b05263b8/perissodactyla-zebra--sub-Zebra1.tar.gz.part002",
+          "bytes": 1034578912,
+          "sha256": "aebe7bf55fb5efd4ceeb43cecefdcdaf8262cf9a64dace8ad2bc43229e325267"
+        }
+      ],
+      "uncompressedBytes": 2934249001,
+      "publicNotes": "Visual acceptance pending. 2 diffusion acquisition(s)."
     }
   ]
 }
