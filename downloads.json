@@ -2662,6 +2662,23 @@
       ],
       "uncompressedBytes": 539659640,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "perissodactyla-tapir",
+      "specimenId": "sub-Tapir1",
+      "assetStem": "perissodactyla-tapir--sub-Tapir1",
+      "sourceFingerprint": "0f3f155bba972c5d8dbdaaa64479d14a007a4cc59a81dce71b602aea9843079e",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Tapir1-0f3f155bba",
+      "assets": [
+        {
+          "name": "perissodactyla-tapir--sub-Tapir1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Tapir1-0f3f155bba/perissodactyla-tapir--sub-Tapir1.tar.gz",
+          "bytes": 561998753,
+          "sha256": "9109f88240795a7a5d4651ae1d754df6f36708f9946bf21a2ffd7d121c3477dd"
+        }
+      ],
+      "uncompressedBytes": 561931372,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
