@@ -2713,6 +2713,23 @@
       ],
       "uncompressedBytes": 1191327081,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "perissodactyla-horse",
+      "specimenId": "sub-Horse2",
+      "assetStem": "perissodactyla-horse--sub-Horse2",
+      "sourceFingerprint": "d3eb2c8e21c9516563e2cc1f473fb65ed8b255a70777fba450e05c8faff0f191",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Horse2-d3eb2c8e21",
+      "assets": [
+        {
+          "name": "perissodactyla-horse--sub-Horse2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Horse2-d3eb2c8e21/perissodactyla-horse--sub-Horse2.tar.gz",
+          "bytes": 1528656833,
+          "sha256": "5234e8a8703010318b9c56e1818faa64151b408f4a0f3ca028ca41c27541ca0b"
+        }
+      ],
+      "uncompressedBytes": 1528493368,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
