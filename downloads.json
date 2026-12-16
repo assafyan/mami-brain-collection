@@ -2822,6 +2822,47 @@
       ],
       "uncompressedBytes": 4378899680,
       "publicNotes": "Visual acceptance pending. 4 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "lagomorpha-rabbit",
+      "specimenId": "sub-Rabbit1",
+      "assetStem": "lagomorpha-rabbit--sub-Rabbit1",
+      "sourceFingerprint": "9a795d39e82b8da0bcf07e11e9813c2e51e055be0adaa858dbf32ee1539372aa",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Rabbit1-9a795d39e8",
+      "assets": [
+        {
+          "name": "lagomorpha-rabbit--sub-Rabbit1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Rabbit1-9a795d39e8/lagomorpha-rabbit--sub-Rabbit1.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "2c5a0642390f192252b2cdc2cdc76143023c942a6263611eebcf3f64432f23d5"
+        },
+        {
+          "name": "lagomorpha-rabbit--sub-Rabbit1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Rabbit1-9a795d39e8/lagomorpha-rabbit--sub-Rabbit1.tar.gz.part002",
+          "bytes": 1900000000,
+          "sha256": "bbc07d6343526ad5f4df748f8a0c302aaec27faa8840e32343b62f9a37e1e587"
+        },
+        {
+          "name": "lagomorpha-rabbit--sub-Rabbit1.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Rabbit1-9a795d39e8/lagomorpha-rabbit--sub-Rabbit1.tar.gz.part003",
+          "bytes": 1900000000,
+          "sha256": "bfab64b1083fa3365f674cf37f4d184222148f226d484453c4eb67b994b3ff5c"
+        },
+        {
+          "name": "lagomorpha-rabbit--sub-Rabbit1.tar.gz.part004",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Rabbit1-9a795d39e8/lagomorpha-rabbit--sub-Rabbit1.tar.gz.part004",
+          "bytes": 1900000000,
+          "sha256": "f3efeb3280164c80da87d758a62d78b534d17077c2cebeaf00cbab6ad2d8be72"
+        },
+        {
+          "name": "lagomorpha-rabbit--sub-Rabbit1.tar.gz.part005",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Rabbit1-9a795d39e8/lagomorpha-rabbit--sub-Rabbit1.tar.gz.part005",
+          "bytes": 245762183,
+          "sha256": "be89da2a050c1e627a1cf0f35f353ab08006382a7b4499d98a73c3261fafbf44"
+        }
+      ],
+      "uncompressedBytes": 7845046709,
+      "publicNotes": "Visual acceptance pending. 3 diffusion acquisition(s)."
     }
   ]
 }
