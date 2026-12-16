@@ -2560,6 +2560,23 @@
       ],
       "uncompressedBytes": 16462635,
       "publicNotes": "Visual acceptance pending. Anatomical T2 only. No diffusion acquisition or DTI maps."
+    },
+    {
+      "animalId": "eulipotyphla-commonhedgehog",
+      "specimenId": "sub-CommonHedgeHog3",
+      "assetStem": "eulipotyphla-commonhedgehog--sub-CommonHedgeHog3",
+      "sourceFingerprint": "8695697750852124b82662f7f22cb59ac57a80b1c846b36ee68cdd353100b4c4",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-CommonHedgeHog3-8695697750",
+      "assets": [
+        {
+          "name": "eulipotyphla-commonhedgehog--sub-CommonHedgeHog3.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-CommonHedgeHog3-8695697750/eulipotyphla-commonhedgehog--sub-CommonHedgeHog3.tar.gz",
+          "bytes": 369188385,
+          "sha256": "4c1ed20885ec35814f6f901c0fdd47d0158d461af67b04655607774216fc28aa"
+        }
+      ],
+      "uncompressedBytes": 369135349,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
