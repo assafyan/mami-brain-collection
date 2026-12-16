@@ -2793,6 +2793,35 @@
       ],
       "uncompressedBytes": 3317561555,
       "publicNotes": "Visual acceptance pending. 5 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "marsupialia-redkangaroo",
+      "specimenId": "sub-RedKangaroo2",
+      "assetStem": "marsupialia-redkangaroo--sub-RedKangaroo2",
+      "sourceFingerprint": "8a22a1ff58535b802ee65b1c0eb1b51af78f11d9552e69421cacbb13e9c49c07",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-RedKangaroo2-8a22a1ff58",
+      "assets": [
+        {
+          "name": "marsupialia-redkangaroo--sub-RedKangaroo2.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-RedKangaroo2-8a22a1ff58/marsupialia-redkangaroo--sub-RedKangaroo2.tar.gz.part001",
+          "bytes": 1900000000,
+          "sha256": "de1ba464401b6fca3748ce107e3e37c21dcf639792fe7dc7dec8d61d19e157f4"
+        },
+        {
+          "name": "marsupialia-redkangaroo--sub-RedKangaroo2.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-RedKangaroo2-8a22a1ff58/marsupialia-redkangaroo--sub-RedKangaroo2.tar.gz.part002",
+          "bytes": 1900000000,
+          "sha256": "0e21f155e530550d5bb5bf0e95a74981eefd333b4eeb5b9d8b5a0c96285dfaad"
+        },
+        {
+          "name": "marsupialia-redkangaroo--sub-RedKangaroo2.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-RedKangaroo2-8a22a1ff58/marsupialia-redkangaroo--sub-RedKangaroo2.tar.gz.part003",
+          "bytes": 579355530,
+          "sha256": "1c0f3f38d21b3d8b971526830da665323343c6a3ed7c4eacce9d64d01fc55169"
+        }
+      ],
+      "uncompressedBytes": 4378899680,
+      "publicNotes": "Visual acceptance pending. 4 diffusion acquisition(s)."
     }
   ]
 }
