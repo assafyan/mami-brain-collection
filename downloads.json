@@ -2645,6 +2645,23 @@
       ],
       "uncompressedBytes": 510673032,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "marsupialia-batongia",
+      "specimenId": "sub-Batongia1",
+      "assetStem": "marsupialia-batongia--sub-Batongia1",
+      "sourceFingerprint": "9c3d7e460fc7d75b7c8bc3665b2521190cc8f6fe0566e3190f344a731e6580d1",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Batongia1-9c3d7e460f",
+      "assets": [
+        {
+          "name": "marsupialia-batongia--sub-Batongia1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Batongia1-9c3d7e460f/marsupialia-batongia--sub-Batongia1.tar.gz",
+          "bytes": 539725555,
+          "sha256": "3d81e033381d863444704d50ebed3ecdf77811ce455bb3f3eab146bdfe343149"
+        }
+      ],
+      "uncompressedBytes": 539659640,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
