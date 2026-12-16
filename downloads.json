@@ -2679,6 +2679,23 @@
       ],
       "uncompressedBytes": 561931372,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "lagomorpha-rabbit",
+      "specimenId": "sub-Rabbit2",
+      "assetStem": "lagomorpha-rabbit--sub-Rabbit2",
+      "sourceFingerprint": "3928725f152d9f02899c48590addd9e2b44d7ee042f967a73defb815cb6691dd",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Rabbit2-3928725f15",
+      "assets": [
+        {
+          "name": "lagomorpha-rabbit--sub-Rabbit2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Rabbit2-3928725f15/lagomorpha-rabbit--sub-Rabbit2.tar.gz",
+          "bytes": 686550722,
+          "sha256": "875a6f786465629816fe6559955f03ad2073c1baf7823c471ba12d67e653ded2"
+        }
+      ],
+      "uncompressedBytes": 686467180,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
