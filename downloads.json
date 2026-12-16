@@ -2611,6 +2611,23 @@
       ],
       "uncompressedBytes": 430502190,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "lagomorpha-hare",
+      "specimenId": "sub-Hare2",
+      "assetStem": "lagomorpha-hare--sub-Hare2",
+      "sourceFingerprint": "c62081679a1f64367173285907fce9ce0e86f0dfb3451550e14921004b778919",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Hare2-c62081679a",
+      "assets": [
+        {
+          "name": "lagomorpha-hare--sub-Hare2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Hare2-c62081679a/lagomorpha-hare--sub-Hare2.tar.gz",
+          "bytes": 490983546,
+          "sha256": "149e358679554c0b7441a0571d0cd9ff368b3edc06bf3b58ad0a08e942248543"
+        }
+      ],
+      "uncompressedBytes": 490921642,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
