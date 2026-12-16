@@ -2577,6 +2577,23 @@
       ],
       "uncompressedBytes": 369135349,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "eulipotyphla-commonhedgehog",
+      "specimenId": "sub-CommonHedgeHog2",
+      "assetStem": "eulipotyphla-commonhedgehog--sub-CommonHedgeHog2",
+      "sourceFingerprint": "ff6d870b9826a0620409e4c60de19a75c9e2d994f7eb80de345bec8ba5913d1f",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-CommonHedgeHog2-ff6d870b98",
+      "assets": [
+        {
+          "name": "eulipotyphla-commonhedgehog--sub-CommonHedgeHog2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-CommonHedgeHog2-ff6d870b98/eulipotyphla-commonhedgehog--sub-CommonHedgeHog2.tar.gz",
+          "bytes": 390978737,
+          "sha256": "0459ad559da8960e79740bcb3d63dab2576599055d385294ecb4845fc6145518"
+        }
+      ],
+      "uncompressedBytes": 390923942,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
