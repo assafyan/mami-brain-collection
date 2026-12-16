@@ -2628,6 +2628,23 @@
       ],
       "uncompressedBytes": 490921642,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "marsupialia-redneckwallaby",
+      "specimenId": "sub-RedNeckWallaby1",
+      "assetStem": "marsupialia-redneckwallaby--sub-RedNeckWallaby1",
+      "sourceFingerprint": "16f96f98677b985b56a21cde4b21bb054cd1e4056dd8ecad5551a2a1d2c1cea2",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-RedNeckWallaby1-16f96f9867",
+      "assets": [
+        {
+          "name": "marsupialia-redneckwallaby--sub-RedNeckWallaby1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-RedNeckWallaby1-16f96f9867/marsupialia-redneckwallaby--sub-RedNeckWallaby1.tar.gz",
+          "bytes": 510741595,
+          "sha256": "a5579c741fbbe116d12a9916f0cc674401116d04c18ec4da1f5be7e8d5e81116"
+        }
+      ],
+      "uncompressedBytes": 510673032,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
