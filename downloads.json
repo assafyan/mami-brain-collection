@@ -2543,6 +2543,23 @@
       "assetStem": "chiroptera-asellia--sub-Asellia2",
       "sourceFingerprint": "6911de291a0585913c26d38b7e08718542bf5be4c22995422b6ac1a487c02490",
       "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Asellia2-6911de291a"
+    },
+    {
+      "animalId": "eulipotyphla-etruscanshrew",
+      "specimenId": "sub-EtruscanShrew1",
+      "assetStem": "eulipotyphla-etruscanshrew--sub-EtruscanShrew1",
+      "sourceFingerprint": "ec48b0e9fbadea32c3216ba3b3c6926a8f3a4b5a9964ac91fef3aa08536fde85",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-EtruscanShrew1-ec48b0e9fb",
+      "assets": [
+        {
+          "name": "eulipotyphla-etruscanshrew--sub-EtruscanShrew1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-EtruscanShrew1-ec48b0e9fb/eulipotyphla-etruscanshrew--sub-EtruscanShrew1.tar.gz",
+          "bytes": 16466686,
+          "sha256": "ed78bc747f188befb1f4583083bebdaff9dde3bf8d134aa6f3cc78345c5ca642"
+        }
+      ],
+      "uncompressedBytes": 16462635,
+      "publicNotes": "Visual acceptance pending. Anatomical T2 only. No diffusion acquisition or DTI maps."
     }
   ]
 }
