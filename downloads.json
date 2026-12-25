@@ -3158,6 +3158,29 @@
       ],
       "uncompressedBytes": 965827534,
       "publicNotes": "Visual acceptance pending. 2 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-mangebi",
+      "specimenId": "sub-Mangebi1",
+      "assetStem": "primates-mangebi--sub-Mangebi1",
+      "sourceFingerprint": "43b7169bdec37bef34082d3c93329d1e80487d543356b649aac714ade2db9c8f",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Mangebi1-43b7169bde",
+      "assets": [
+        {
+          "name": "primates-mangebi--sub-Mangebi1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Mangebi1-43b7169bde/primates-mangebi--sub-Mangebi1.tar.gz.part001",
+          "bytes": 900000000,
+          "sha256": "a9726c423f68bd5d5c266094fb3e55e7d982c689ed25e73582b85340ad8abee8"
+        },
+        {
+          "name": "primates-mangebi--sub-Mangebi1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Mangebi1-43b7169bde/primates-mangebi--sub-Mangebi1.tar.gz.part002",
+          "bytes": 69102994,
+          "sha256": "973894bbda5b4c664ae3f9d9ded4f9fc334c4788d1cb1a434a351c3068924ad5"
+        }
+      ],
+      "uncompressedBytes": 969435109,
+      "publicNotes": "Visual acceptance pending. 2 diffusion acquisition(s)."
     }
   ]
 }
