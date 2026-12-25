@@ -2982,6 +2982,23 @@
       ],
       "uncompressedBytes": 508901803,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-macaqueblack",
+      "specimenId": "sub-MacaqueBlack1",
+      "assetStem": "primates-macaqueblack--sub-MacaqueBlack1",
+      "sourceFingerprint": "49085b70d4bba3d92b5d05ecfc02866326b003d4d5c6daf0989f69886d021880",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-MacaqueBlack1-49085b70d4",
+      "assets": [
+        {
+          "name": "primates-macaqueblack--sub-MacaqueBlack1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-MacaqueBlack1-49085b70d4/primates-macaqueblack--sub-MacaqueBlack1.tar.gz",
+          "bytes": 517370271,
+          "sha256": "d6990e1bb313818762857b0e730dfcf19daa038a3b0f732008655f0eeffce1e0"
+        }
+      ],
+      "uncompressedBytes": 517411129,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
