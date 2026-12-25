@@ -3067,6 +3067,23 @@
       ],
       "uncompressedBytes": 582970406,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-brownlemur",
+      "specimenId": "sub-BrownLemur1",
+      "assetStem": "primates-brownlemur--sub-BrownLemur1",
+      "sourceFingerprint": "f94f778501cb8287734fcc044de92ce680b58151a4d2da7b38495591a2c05972",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-BrownLemur1-f94f778501",
+      "assets": [
+        {
+          "name": "primates-brownlemur--sub-BrownLemur1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BrownLemur1-f94f778501/primates-brownlemur--sub-BrownLemur1.tar.gz",
+          "bytes": 596535285,
+          "sha256": "14b41976ac0983d815ea6b253cddf152360ca3777398a413c9026f2153a14526"
+        }
+      ],
+      "uncompressedBytes": 596744191,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
