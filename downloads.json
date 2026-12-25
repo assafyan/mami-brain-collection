@@ -3250,6 +3250,29 @@
       ],
       "uncompressedBytes": 1213122585,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-babbon",
+      "specimenId": "sub-Baboon1",
+      "assetStem": "primates-babbon--sub-Baboon1",
+      "sourceFingerprint": "1bcf13cb95f44deff7141ed5906f36f0c408d233ba760f5843fa3bf105f9db61",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Baboon1-1bcf13cb95",
+      "assets": [
+        {
+          "name": "primates-babbon--sub-Baboon1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Baboon1-1bcf13cb95/primates-babbon--sub-Baboon1.tar.gz.part001",
+          "bytes": 900000000,
+          "sha256": "9ab6c21c7d362b9e395c6e7cf280f52130cb796b4de1c388d7998a18baa804ff"
+        },
+        {
+          "name": "primates-babbon--sub-Baboon1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Baboon1-1bcf13cb95/primates-babbon--sub-Baboon1.tar.gz.part002",
+          "bytes": 769328463,
+          "sha256": "2d38ba9007f8f7e80ac13cafd2ff36e4825080e2c6b27ad28d51dc9ad8423f05"
+        }
+      ],
+      "uncompressedBytes": 1670719064,
+      "publicNotes": "Visual acceptance pending. 2 diffusion acquisition(s)."
     }
   ]
 }
