@@ -2897,6 +2897,23 @@
       ],
       "uncompressedBytes": 474965046,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-colobus",
+      "specimenId": "sub-Colobus1",
+      "assetStem": "primates-colobus--sub-Colobus1",
+      "sourceFingerprint": "d17bfcfcea6a4b3b86970c5eae33280c1e71f93dd860ec0f21c9260650de256a",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Colobus1-d17bfcfcea",
+      "assets": [
+        {
+          "name": "primates-colobus--sub-Colobus1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Colobus1-d17bfcfcea/primates-colobus--sub-Colobus1.tar.gz",
+          "bytes": 479800061,
+          "sha256": "d258ed21a6ab624387ffe7b9affaaea16d4ffc8384f300203b8fd7cd8d78d78e"
+        }
+      ],
+      "uncompressedBytes": 479896306,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
