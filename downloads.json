@@ -3135,6 +3135,29 @@
       ],
       "uncompressedBytes": 767050584,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-siamang",
+      "specimenId": "sub-Siamang1",
+      "assetStem": "primates-siamang--sub-Siamang1",
+      "sourceFingerprint": "c0a40b553d7c08a029a3e960f77a872efab0e3da1ec08f9d212c07de116cab28",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Siamang1-c0a40b553d",
+      "assets": [
+        {
+          "name": "primates-siamang--sub-Siamang1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Siamang1-c0a40b553d/primates-siamang--sub-Siamang1.tar.gz.part001",
+          "bytes": 900000000,
+          "sha256": "687114cca276eca3783e9c7d2d5f8083effdf286f37ec53775c7d7ab0a336194"
+        },
+        {
+          "name": "primates-siamang--sub-Siamang1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Siamang1-c0a40b553d/primates-siamang--sub-Siamang1.tar.gz.part002",
+          "bytes": 65302503,
+          "sha256": "2be79203ecd7065da67387c7c4fdad3bb5b2e47f6f656a3dfc2d412ff026403b"
+        }
+      ],
+      "uncompressedBytes": 965827534,
+      "publicNotes": "Visual acceptance pending. 2 diffusion acquisition(s)."
     }
   ]
 }
