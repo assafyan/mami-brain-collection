@@ -3273,6 +3273,35 @@
       ],
       "uncompressedBytes": 1670719064,
       "publicNotes": "Visual acceptance pending. 2 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-howlermonkey",
+      "specimenId": "sub-HowlerMonkey1",
+      "assetStem": "primates-howlermonkey--sub-HowlerMonkey1",
+      "sourceFingerprint": "40bea237a5d577b9dbb8b4fe0bf43008645fcaef9f805d367e92a4f9d256b323",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-HowlerMonkey1-40bea237a5",
+      "assets": [
+        {
+          "name": "primates-howlermonkey--sub-HowlerMonkey1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-HowlerMonkey1-40bea237a5/primates-howlermonkey--sub-HowlerMonkey1.tar.gz.part001",
+          "bytes": 900000000,
+          "sha256": "b6948b307b8b4dee05948c472d219036ae28df25f725074cc164b073b3f8d72e"
+        },
+        {
+          "name": "primates-howlermonkey--sub-HowlerMonkey1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-HowlerMonkey1-40bea237a5/primates-howlermonkey--sub-HowlerMonkey1.tar.gz.part002",
+          "bytes": 900000000,
+          "sha256": "037d622b4962f1fe50df5caec0265d593a0801ff20b72994ddee9fd70455d8d1"
+        },
+        {
+          "name": "primates-howlermonkey--sub-HowlerMonkey1.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-HowlerMonkey1-40bea237a5/primates-howlermonkey--sub-HowlerMonkey1.tar.gz.part003",
+          "bytes": 530558554,
+          "sha256": "64e609950779bd7ecaa183f700b9e1ee4dd5b621655edde1feab4a1aafee5999"
+        }
+      ],
+      "uncompressedBytes": 2331050707,
+      "publicNotes": "Visual acceptance pending. 3 diffusion acquisition(s)."
     }
   ]
 }
