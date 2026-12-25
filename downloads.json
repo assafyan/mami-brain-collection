@@ -3101,6 +3101,23 @@
       ],
       "uncompressedBytes": 616696159,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-mandrill",
+      "specimenId": "sub-Mandrill2",
+      "assetStem": "primates-mandrill--sub-Mandrill2",
+      "sourceFingerprint": "64220f6a6602ddca8df5ef4d47429daf6888f3d0ce01cc26db39b04f1ba5798d",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Mandrill2-64220f6a66",
+      "assets": [
+        {
+          "name": "primates-mandrill--sub-Mandrill2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Mandrill2-64220f6a66/primates-mandrill--sub-Mandrill2.tar.gz",
+          "bytes": 753238774,
+          "sha256": "a1bf433d1da4041e059c555899a60cf0f5ba976e4db388b5a58ec693c86ed90b"
+        }
+      ],
+      "uncompressedBytes": 757113718,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
