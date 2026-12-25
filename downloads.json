@@ -3227,6 +3227,29 @@
       ],
       "uncompressedBytes": 1206609854,
       "publicNotes": "Visual acceptance pending. 2 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-marmoset",
+      "specimenId": "sub-Marmoset1",
+      "assetStem": "primates-marmoset--sub-Marmoset1",
+      "sourceFingerprint": "bfc6d60a955eff301c350a528430f342024c1dbc10cf671659e73ad953866271",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Marmoset1-bfc6d60a95",
+      "assets": [
+        {
+          "name": "primates-marmoset--sub-Marmoset1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Marmoset1-bfc6d60a95/primates-marmoset--sub-Marmoset1.tar.gz.part001",
+          "bytes": 900000000,
+          "sha256": "07f6af7a99e4681a9d365c6d976498261b44cfb4cf00ddfdd75fa98f3123ac96"
+        },
+        {
+          "name": "primates-marmoset--sub-Marmoset1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Marmoset1-bfc6d60a95/primates-marmoset--sub-Marmoset1.tar.gz.part002",
+          "bytes": 312152724,
+          "sha256": "039c1e9959bc5a73d10134dc6da616c5f9d79b4d010edcedbdabfe45271a4aba"
+        }
+      ],
+      "uncompressedBytes": 1213122585,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
