@@ -3496,6 +3496,113 @@
       ],
       "uncompressedBytes": 8102890063,
       "publicNotes": "Visual acceptance pending. 4 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-orangutan",
+      "specimenId": "sub-Orangutan4",
+      "assetStem": "primates-orangutan--sub-Orangutan4",
+      "sourceFingerprint": "05d28e904fdae3b396d8b17f9fb939d8d40ad86c3cdd24e690c6f5fd9ae2bfe8",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Orangutan4-05d28e904f",
+      "assets": [
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part001",
+          "bytes": 900000000,
+          "sha256": "219e8d5ce6aea4bff0648cf40edd2f3b2988b468530ec1cf7e43ffc08a8fa09e"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part002",
+          "bytes": 900000000,
+          "sha256": "865e2ead197477f8695c04b2e2f9d9e0b1d2eff5fc062d9f7832fdf9ebca63e6"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part003",
+          "bytes": 900000000,
+          "sha256": "caaf74aad3c5baa7b5ac3d95c9a67dd5b3e563fe4d4029f0801e1f90db9e7285"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part004",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part004",
+          "bytes": 900000000,
+          "sha256": "94b9f9f15759e730b8565e3e0803c3955566dfe0e2ef8536eabfaa033aaa8b80"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part005",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part005",
+          "bytes": 900000000,
+          "sha256": "19cc502a70a6c128a21261c65dbf5b6f2004af46298936d57fb16617d5f349a0"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part006",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part006",
+          "bytes": 900000000,
+          "sha256": "7c8720d0f34bc3cb5aa714ac41eeb2f1e5494b27b7191bc3b753b9151c85081b"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part007",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part007",
+          "bytes": 900000000,
+          "sha256": "eed31ac2d1f47a6c2fd5dfb8c26847c1402552669ba30b148d7fece80a0b5a0e"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part008",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part008",
+          "bytes": 900000000,
+          "sha256": "e8c8c601dc7d30c9503785ca101c6e5c247d3c6d9bf73b5b8ac6c6993029ae04"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part009",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part009",
+          "bytes": 900000000,
+          "sha256": "f226c27d2c109f2eb56651779803105e923fa7975576db0d869a2b3294d65db7"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part010",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part010",
+          "bytes": 900000000,
+          "sha256": "db622ccfbc2881a5b55cb42d568d6919b97e59412a193c9bd98d815a0f32397c"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part011",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part011",
+          "bytes": 900000000,
+          "sha256": "2c7bb6539d64051621fa0f54a26eb10e0ca3c9cea971249ae9fec54e43861f75"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part012",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part012",
+          "bytes": 900000000,
+          "sha256": "17b67b417e227073dee6571a143e23534a66f5200f62fee58300bb0d6dc6e347"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part013",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part013",
+          "bytes": 900000000,
+          "sha256": "b8b5cca07ff80150a1ea458307b38332b0d511fb908be9813b4bae9e4f7cff3a"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part014",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part014",
+          "bytes": 900000000,
+          "sha256": "f0ed5671fafbe38413cc8274c5b9a662b3bd01b2f80200794795be1f5b7e66bc"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part015",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part015",
+          "bytes": 900000000,
+          "sha256": "bb5e34e73b02746d4cbd34157c7dddd721d4b83a08762d2caa1aeecd7f2818a4"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan4.tar.gz.part016",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan4-05d28e904f/primates-orangutan--sub-Orangutan4.tar.gz.part016",
+          "bytes": 149957093,
+          "sha256": "5abead3b369b763dd939c27084c4812560da3c69bc820bcb234fbfda69682b79"
+        }
+      ],
+      "uncompressedBytes": 13647012402,
+      "publicNotes": "Visual acceptance pending. 3 diffusion acquisition(s)."
     }
   ]
 }
