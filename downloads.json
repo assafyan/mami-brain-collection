@@ -3302,6 +3302,41 @@
       ],
       "uncompressedBytes": 2331050707,
       "publicNotes": "Visual acceptance pending. 3 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-orangutan",
+      "specimenId": "sub-Orangutan1",
+      "assetStem": "primates-orangutan--sub-Orangutan1",
+      "sourceFingerprint": "5ebfd859b0bd762937230f8b372ebe78e93e59c18984e6ee0b0061d2ddcda5d1",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Orangutan1-5ebfd859b0",
+      "assets": [
+        {
+          "name": "primates-orangutan--sub-Orangutan1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan1-5ebfd859b0/primates-orangutan--sub-Orangutan1.tar.gz.part001",
+          "bytes": 900000000,
+          "sha256": "846ad19c552b486d29d89f1234405d9d415bf2fb8933250de11d6ad52d7c3401"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan1-5ebfd859b0/primates-orangutan--sub-Orangutan1.tar.gz.part002",
+          "bytes": 900000000,
+          "sha256": "6c0d69ea97a20779615673c4092ddb333d334ec8da0f65702524012205e876b3"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan1.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan1-5ebfd859b0/primates-orangutan--sub-Orangutan1.tar.gz.part003",
+          "bytes": 900000000,
+          "sha256": "a48a1a0e99b1703f40d1171e698ec86a8affcf27a5b014e4dc9fdf8c99567989"
+        },
+        {
+          "name": "primates-orangutan--sub-Orangutan1.tar.gz.part004",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan1-5ebfd859b0/primates-orangutan--sub-Orangutan1.tar.gz.part004",
+          "bytes": 66997718,
+          "sha256": "589271b7b65ab0251c24f3cd26942f90de9610fc6fd252a16d4053cedb39d76b"
+        }
+      ],
+      "uncompressedBytes": 2773628195,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
