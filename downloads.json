@@ -2880,6 +2880,23 @@
       ],
       "uncompressedBytes": 76127913,
       "publicNotes": "Visual acceptance pending. Anatomical scans only (T1 reference). No diffusion acquisition or DTI maps."
+    },
+    {
+      "animalId": "primates-macaquecrabeating",
+      "specimenId": "sub-Macaque4",
+      "assetStem": "primates-macaquecrabeating--sub-Macaque4",
+      "sourceFingerprint": "2418178fdd2c4363dcd342c00b455985ed98ce222ce0125839df54235b1c8867",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Macaque4-2418178fdd",
+      "assets": [
+        {
+          "name": "primates-macaquecrabeating--sub-Macaque4.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Macaque4-2418178fdd/primates-macaquecrabeating--sub-Macaque4.tar.gz",
+          "bytes": 474944691,
+          "sha256": "4216fe92ca516e3ce3ac1f8b688a7680202f1c63bf34d40374e017952207cf37"
+        }
+      ],
+      "uncompressedBytes": 474965046,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
