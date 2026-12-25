@@ -2931,6 +2931,23 @@
       ],
       "uncompressedBytes": 498113838,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-lemurcatta",
+      "specimenId": "sub-LemurCatta1",
+      "assetStem": "primates-lemurcatta--sub-LemurCatta1",
+      "sourceFingerprint": "c726a406fddd2cf573c984c7f8f6f1223edf2b11fb42d9c53865bea53edee939",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-LemurCatta1-c726a406fd",
+      "assets": [
+        {
+          "name": "primates-lemurcatta--sub-LemurCatta1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-LemurCatta1-c726a406fd/primates-lemurcatta--sub-LemurCatta1.tar.gz",
+          "bytes": 499350106,
+          "sha256": "acc1871a0a9bf3f21bea07c0cecbbbaae0c4a7f98f0f26564cf549e3f572956c"
+        }
+      ],
+      "uncompressedBytes": 499396624,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
