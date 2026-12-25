@@ -3016,6 +3016,23 @@
       ],
       "uncompressedBytes": 517515681,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-tamarincottontop",
+      "specimenId": "sub-TamarinCottonTop2",
+      "assetStem": "primates-tamarincottontop--sub-TamarinCottonTop2",
+      "sourceFingerprint": "d01e7d703ce02c6bed8aafe33b7c0462c4b9972e773e037eb17cb0bffaca248b",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-TamarinCottonTop2-d01e7d703c",
+      "assets": [
+        {
+          "name": "primates-tamarincottontop--sub-TamarinCottonTop2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-TamarinCottonTop2-d01e7d703c/primates-tamarincottontop--sub-TamarinCottonTop2.tar.gz",
+          "bytes": 528515608,
+          "sha256": "9cffbd4bfbc03a64ab9a6edccd26e61a0db638c875346b95f64f7929b5352983"
+        }
+      ],
+      "uncompressedBytes": 528530760,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
