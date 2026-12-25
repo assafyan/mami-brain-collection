@@ -3337,6 +3337,47 @@
       ],
       "uncompressedBytes": 2773628195,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-brownlemur",
+      "specimenId": "sub-BrownLemur2",
+      "assetStem": "primates-brownlemur--sub-BrownLemur2",
+      "sourceFingerprint": "fafee13434c40f191f456e4ee5f55a6cbbb487ce88903b3c3c928dc4cce57964",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-BrownLemur2-fafee13434",
+      "assets": [
+        {
+          "name": "primates-brownlemur--sub-BrownLemur2.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BrownLemur2-fafee13434/primates-brownlemur--sub-BrownLemur2.tar.gz.part001",
+          "bytes": 900000000,
+          "sha256": "c68e8ccf75551f27af52e8eb27b59806da53912693fe105bc7293e78f19c4398"
+        },
+        {
+          "name": "primates-brownlemur--sub-BrownLemur2.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BrownLemur2-fafee13434/primates-brownlemur--sub-BrownLemur2.tar.gz.part002",
+          "bytes": 900000000,
+          "sha256": "eb3c5df89b2459f981ee91c8bc7701794d8a119b0859992e3cbf9bf5da84d40a"
+        },
+        {
+          "name": "primates-brownlemur--sub-BrownLemur2.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BrownLemur2-fafee13434/primates-brownlemur--sub-BrownLemur2.tar.gz.part003",
+          "bytes": 900000000,
+          "sha256": "45996f2fa55af81a0805a4e6473f68fecfe64b3e089bd20ad628d505f82476ad"
+        },
+        {
+          "name": "primates-brownlemur--sub-BrownLemur2.tar.gz.part004",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BrownLemur2-fafee13434/primates-brownlemur--sub-BrownLemur2.tar.gz.part004",
+          "bytes": 900000000,
+          "sha256": "1cd398efae4392560849c3efcfe6095e5acd728d612487c2457f322492f53573"
+        },
+        {
+          "name": "primates-brownlemur--sub-BrownLemur2.tar.gz.part005",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BrownLemur2-fafee13434/primates-brownlemur--sub-BrownLemur2.tar.gz.part005",
+          "bytes": 411593086,
+          "sha256": "352e6c1670c22e819679522e024623d6d2f20556e751647343aa84f2c6e51e34"
+        }
+      ],
+      "uncompressedBytes": 4011339532,
+      "publicNotes": "Visual acceptance pending. 4 diffusion acquisition(s)."
     }
   ]
 }
