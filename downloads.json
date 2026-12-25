@@ -3431,6 +3431,71 @@
       ],
       "uncompressedBytes": 6187523880,
       "publicNotes": "Visual acceptance pending. 2 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-chimpanze",
+      "specimenId": "sub-Chimpanzee1",
+      "assetStem": "primates-chimpanze--sub-Chimpanzee1",
+      "sourceFingerprint": "60a8900c05a8381271f44357e4682d35ec8175c58282348ce637dcc654250777",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Chimpanzee1-60a8900c05",
+      "assets": [
+        {
+          "name": "primates-chimpanze--sub-Chimpanzee1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Chimpanzee1-60a8900c05/primates-chimpanze--sub-Chimpanzee1.tar.gz.part001",
+          "bytes": 900000000,
+          "sha256": "b414e61d73ba281dca0022cc45d8b8ca31c0e4718cf3272906ec40c95c52e6cc"
+        },
+        {
+          "name": "primates-chimpanze--sub-Chimpanzee1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Chimpanzee1-60a8900c05/primates-chimpanze--sub-Chimpanzee1.tar.gz.part002",
+          "bytes": 900000000,
+          "sha256": "f08e5c01203aef59686b7aab487f3d15848ba7f43d96522cf2bf822b67f960fc"
+        },
+        {
+          "name": "primates-chimpanze--sub-Chimpanzee1.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Chimpanzee1-60a8900c05/primates-chimpanze--sub-Chimpanzee1.tar.gz.part003",
+          "bytes": 900000000,
+          "sha256": "a5ee823ce08b386ac0212f84fb93dede27403586708822d14db7314ced87e7a2"
+        },
+        {
+          "name": "primates-chimpanze--sub-Chimpanzee1.tar.gz.part004",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Chimpanzee1-60a8900c05/primates-chimpanze--sub-Chimpanzee1.tar.gz.part004",
+          "bytes": 900000000,
+          "sha256": "3e15f9916cabe9866231c01dfb7c6ad5d19a556fbc238c802182b42662bf3abe"
+        },
+        {
+          "name": "primates-chimpanze--sub-Chimpanzee1.tar.gz.part005",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Chimpanzee1-60a8900c05/primates-chimpanze--sub-Chimpanzee1.tar.gz.part005",
+          "bytes": 900000000,
+          "sha256": "f2d225e80e1cc6c802a66090ea4b08057b2fa02c1e795d24d578b82c06d16e4e"
+        },
+        {
+          "name": "primates-chimpanze--sub-Chimpanzee1.tar.gz.part006",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Chimpanzee1-60a8900c05/primates-chimpanze--sub-Chimpanzee1.tar.gz.part006",
+          "bytes": 900000000,
+          "sha256": "5a41cb3679df7d54968c6fa1a87e8f263a53c6e1251f647325860778d7843236"
+        },
+        {
+          "name": "primates-chimpanze--sub-Chimpanzee1.tar.gz.part007",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Chimpanzee1-60a8900c05/primates-chimpanze--sub-Chimpanzee1.tar.gz.part007",
+          "bytes": 900000000,
+          "sha256": "ce12dcafe03d720710e4bc4198e1f87e5971f0882469b6f4ac57d02891da88f6"
+        },
+        {
+          "name": "primates-chimpanze--sub-Chimpanzee1.tar.gz.part008",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Chimpanzee1-60a8900c05/primates-chimpanze--sub-Chimpanzee1.tar.gz.part008",
+          "bytes": 900000000,
+          "sha256": "b5ae3677c8d4adfe3a78f5693a339fe00e669c45e467607b7f52be870754824f"
+        },
+        {
+          "name": "primates-chimpanze--sub-Chimpanzee1.tar.gz.part009",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Chimpanzee1-60a8900c05/primates-chimpanze--sub-Chimpanzee1.tar.gz.part009",
+          "bytes": 885422755,
+          "sha256": "3370dffd37b901e95a36d237d45cc5788e159829822ff72ff91510a8ede599e0"
+        }
+      ],
+      "uncompressedBytes": 8102890063,
+      "publicNotes": "Visual acceptance pending. 4 diffusion acquisition(s)."
     }
   ]
 }
