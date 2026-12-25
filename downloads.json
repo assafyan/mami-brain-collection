@@ -3033,6 +3033,23 @@
       ],
       "uncompressedBytes": 528530760,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-tamarinemperor",
+      "specimenId": "sub-TamarinEmperor1",
+      "assetStem": "primates-tamarinemperor--sub-TamarinEmperor1",
+      "sourceFingerprint": "be2472ab9246608c1e6d1554642e650e327a9d7ffbb385b1d8f4b5952cc2a1f7",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-TamarinEmperor1-be2472ab92",
+      "assets": [
+        {
+          "name": "primates-tamarinemperor--sub-TamarinEmperor1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-TamarinEmperor1-be2472ab92/primates-tamarinemperor--sub-TamarinEmperor1.tar.gz",
+          "bytes": 558568085,
+          "sha256": "416bd10663e9fcf907684c834d343cfdedbdda654801a4ee9b2996b69390abd8"
+        }
+      ],
+      "uncompressedBytes": 558628851,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
