@@ -2965,6 +2965,23 @@
       ],
       "uncompressedBytes": 502581967,
       "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-squirrelmonkey",
+      "specimenId": "sub-SquirrelMonkey2",
+      "assetStem": "primates-squirrelmonkey--sub-SquirrelMonkey2",
+      "sourceFingerprint": "7b5c483b465dbd15f4d3baa4e9500bf442e70b0d3d82104d8d101e81f6173a44",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-SquirrelMonkey2-7b5c483b46",
+      "assets": [
+        {
+          "name": "primates-squirrelmonkey--sub-SquirrelMonkey2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-SquirrelMonkey2-7b5c483b46/primates-squirrelmonkey--sub-SquirrelMonkey2.tar.gz",
+          "bytes": 508796455,
+          "sha256": "1aaa02b60dc6603330d1579438eb1b6d61b5cf352976615107e4bb00a64fde40"
+        }
+      ],
+      "uncompressedBytes": 508901803,
+      "publicNotes": "Visual acceptance pending. 1 diffusion acquisition(s)."
     }
   ]
 }
