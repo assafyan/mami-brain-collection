@@ -2863,6 +2863,23 @@
       ],
       "uncompressedBytes": 7845046709,
       "publicNotes": "Visual acceptance pending. 3 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-orangutan",
+      "specimenId": "sub-Orangutan2",
+      "assetStem": "primates-orangutan--sub-Orangutan2",
+      "sourceFingerprint": "ed7a006ff0e76a1c1772fc63025f09e84e295b2ccc00757b937523b59b807060",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Orangutan2-ed7a006ff0",
+      "assets": [
+        {
+          "name": "primates-orangutan--sub-Orangutan2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Orangutan2-ed7a006ff0/primates-orangutan--sub-Orangutan2.tar.gz",
+          "bytes": 75719533,
+          "sha256": "71035d768d1ec7b0ca04284b46c7690146178bce08cfb22ee73ce78d16bba736"
+        }
+      ],
+      "uncompressedBytes": 76127913,
+      "publicNotes": "Visual acceptance pending. Anatomical scans only (T1 reference). No diffusion acquisition or DTI maps."
     }
   ]
 }
