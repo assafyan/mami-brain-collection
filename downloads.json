@@ -3204,6 +3204,29 @@
       ],
       "uncompressedBytes": 989300962,
       "publicNotes": "Visual acceptance pending. 2 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "primates-macaquecrabeating",
+      "specimenId": "sub-Macaque1",
+      "assetStem": "primates-macaquecrabeating--sub-Macaque1",
+      "sourceFingerprint": "f14ec4671089c04683dfe87b94a62d877dabdffceb10f94be2f4af35c054bb15",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Macaque1-f14ec46710",
+      "assets": [
+        {
+          "name": "primates-macaquecrabeating--sub-Macaque1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Macaque1-f14ec46710/primates-macaquecrabeating--sub-Macaque1.tar.gz.part001",
+          "bytes": 900000000,
+          "sha256": "dcd642e68708a224f8a1197dd19c203e54189a4c4e13e7d8a9af23a14ae1afd0"
+        },
+        {
+          "name": "primates-macaquecrabeating--sub-Macaque1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Macaque1-f14ec46710/primates-macaquecrabeating--sub-Macaque1.tar.gz.part002",
+          "bytes": 306402665,
+          "sha256": "1994b4a8d5a74519ceb370e899499b031abc3b0e87e532bbd0b578dff5462e1a"
+        }
+      ],
+      "uncompressedBytes": 1206609854,
+      "publicNotes": "Visual acceptance pending. 2 diffusion acquisition(s)."
     }
   ]
 }
