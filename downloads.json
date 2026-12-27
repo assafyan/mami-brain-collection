@@ -3671,6 +3671,23 @@
       ],
       "uncompressedBytes": 386614776,
       "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions."
+    },
+    {
+      "animalId": "rodentia-prairiedog",
+      "specimenId": "sub-PrairieDog1",
+      "assetStem": "rodentia-prairiedog--sub-PrairieDog1",
+      "sourceFingerprint": "b9286ee12a718f8b797edc14a9f535c69978ca51e02a5b34eae408ee2d0a8894",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-PrairieDog1-b9286ee12a",
+      "assets": [
+        {
+          "name": "rodentia-prairiedog--sub-PrairieDog1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-PrairieDog1-b9286ee12a/rodentia-prairiedog--sub-PrairieDog1.tar.gz",
+          "bytes": 403428342,
+          "sha256": "cc0769d25895d5362e9746fb3f703632d72a826194f7a54a31948ee6ddbb008b"
+        }
+      ],
+      "uncompressedBytes": 403469832,
+      "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions."
     }
   ]
 }
