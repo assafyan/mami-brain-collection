@@ -3654,6 +3654,23 @@
       ],
       "uncompressedBytes": 377912416,
       "publicNotes": "Visual acceptance pending. Includes 1 of 2 diffusion acquisitions. Other acquisitions are under review."
+    },
+    {
+      "animalId": "rodentia-coypu",
+      "specimenId": "sub-Coypu1",
+      "assetStem": "rodentia-coypu--sub-Coypu1",
+      "sourceFingerprint": "d51175bc93d0bbb774cdf920172dc52d5c1f14d27787499b9b97e7b4bc9bcdad",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Coypu1-d51175bc93",
+      "assets": [
+        {
+          "name": "rodentia-coypu--sub-Coypu1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Coypu1-d51175bc93/rodentia-coypu--sub-Coypu1.tar.gz",
+          "bytes": 386642468,
+          "sha256": "23571c80a65cb6271f777c80adb0b1212f7290a649fe5f659f2ecbc9d6f992f1"
+        }
+      ],
+      "uncompressedBytes": 386614776,
+      "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions."
     }
   ]
 }
