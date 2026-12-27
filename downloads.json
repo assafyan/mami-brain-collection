@@ -3620,6 +3620,23 @@
       ],
       "uncompressedBytes": 480911683,
       "publicNotes": "Visual acceptance pending. Includes 1 of 2 diffusion acquisitions. Other acquisitions are under review."
+    },
+    {
+      "animalId": "rodentia-vole",
+      "specimenId": "sub-Vole1",
+      "assetStem": "rodentia-vole--sub-Vole1",
+      "sourceFingerprint": "5150076cdb49ed97d41e0f1f6a5c8f017561a2ee64f9763a02b0d7c6a1e497ae",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Vole1-5150076cdb",
+      "assets": [
+        {
+          "name": "rodentia-vole--sub-Vole1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Vole1-5150076cdb/rodentia-vole--sub-Vole1.tar.gz",
+          "bytes": 351728642,
+          "sha256": "bfa132ea3d312eb977d2fbec03b82888dc0a8d7d33d540674acf1877f86ef42a"
+        }
+      ],
+      "uncompressedBytes": 351758308,
+      "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions. Low-b signal estimated with DWguided1vox before motion correction. This may affect FA and MD."
     }
   ]
 }
