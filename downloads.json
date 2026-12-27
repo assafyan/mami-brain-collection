@@ -3773,6 +3773,23 @@
       ],
       "uncompressedBytes": 769084407,
       "publicNotes": "Visual acceptance pending. Includes 2 of 2 diffusion acquisitions."
+    },
+    {
+      "animalId": "rodentia-spinymouse",
+      "specimenId": "sub-SpinyMouse1",
+      "assetStem": "rodentia-spinymouse--sub-SpinyMouse1",
+      "sourceFingerprint": "35d595740e4849921b712f711090acb022624d29426c55652c7d6ebc0ab43d8e",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-SpinyMouse1-35d595740e",
+      "assets": [
+        {
+          "name": "rodentia-spinymouse--sub-SpinyMouse1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-SpinyMouse1-35d595740e/rodentia-spinymouse--sub-SpinyMouse1.tar.gz",
+          "bytes": 787857963,
+          "sha256": "118840b0cb2333307b82f0e2627ab40630e66381882f94e1ea2aadf731857198"
+        }
+      ],
+      "uncompressedBytes": 787815020,
+      "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions. Low-b signal estimated with DWguided1vox before motion correction. This may affect FA and MD."
     }
   ]
 }
