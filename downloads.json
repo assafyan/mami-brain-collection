@@ -3688,6 +3688,23 @@
       ],
       "uncompressedBytes": 403469832,
       "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions."
+    },
+    {
+      "animalId": "rodentia-porcupine",
+      "specimenId": "sub-Porcupine3",
+      "assetStem": "rodentia-porcupine--sub-Porcupine3",
+      "sourceFingerprint": "7035ddfbcc24bcb11bea07424fbeacc4b310ee3348be924870dc7c48a3831239",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Porcupine3-7035ddfbcc",
+      "assets": [
+        {
+          "name": "rodentia-porcupine--sub-Porcupine3.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Porcupine3-7035ddfbcc/rodentia-porcupine--sub-Porcupine3.tar.gz",
+          "bytes": 404188969,
+          "sha256": "3e6b930cf862a4163a5f0e72b70fd90b5467bbabbdadd9094de770d73da1f788"
+        }
+      ],
+      "uncompressedBytes": 404308816,
+      "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions. Low-b signal estimated with DWguided1vox before motion correction. This may affect FA and MD."
     }
   ]
 }
