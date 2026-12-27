@@ -3603,6 +3603,23 @@
       ],
       "uncompressedBytes": 13647012402,
       "publicNotes": "Visual acceptance pending. 3 diffusion acquisition(s)."
+    },
+    {
+      "animalId": "xenarthra-hairyarmadillo",
+      "specimenId": "sub-HairyArmadillo1",
+      "assetStem": "xenarthra-hairyarmadillo--sub-HairyArmadillo1",
+      "sourceFingerprint": "ee6e25a56e42e1111dc197233aedc42dcb94d59939edcacb0751fe1fbad7ccb4",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-HairyArmadillo1-ee6e25a56e",
+      "assets": [
+        {
+          "name": "xenarthra-hairyarmadillo--sub-HairyArmadillo1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-HairyArmadillo1-ee6e25a56e/xenarthra-hairyarmadillo--sub-HairyArmadillo1.tar.gz",
+          "bytes": 480722966,
+          "sha256": "5addd0d06d06df17b76c9ba008545fe0e6eec68fce8db70eb9d010f9a60e9e00"
+        }
+      ],
+      "uncompressedBytes": 480911683,
+      "publicNotes": "Visual acceptance pending. Includes 1 of 2 diffusion acquisitions. Other acquisitions are under review."
     }
   ]
 }
