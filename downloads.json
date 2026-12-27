@@ -3870,6 +3870,35 @@
       ],
       "uncompressedBytes": 1421773074,
       "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions."
+    },
+    {
+      "animalId": "rodentia-agouti",
+      "specimenId": "sub-Agouti2",
+      "assetStem": "rodentia-agouti--sub-Agouti2",
+      "sourceFingerprint": "9d1488911b2f8c8ab2141254d419a932faf50ddbbec994b37a32cf1383953b1b",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Agouti2-9d1488911b",
+      "assets": [
+        {
+          "name": "rodentia-agouti--sub-Agouti2.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Agouti2-9d1488911b/rodentia-agouti--sub-Agouti2.tar.gz.part001",
+          "bytes": 900000000,
+          "sha256": "966bccd1290ff17c88b210b59ca8da1db25abd795093788f7fcfc0e3721f746b"
+        },
+        {
+          "name": "rodentia-agouti--sub-Agouti2.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Agouti2-9d1488911b/rodentia-agouti--sub-Agouti2.tar.gz.part002",
+          "bytes": 900000000,
+          "sha256": "8dc45072b6426ab74cfd349a316f9878055b1354f92cc3a8711938dc84c373f9"
+        },
+        {
+          "name": "rodentia-agouti--sub-Agouti2.tar.gz.part003",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Agouti2-9d1488911b/rodentia-agouti--sub-Agouti2.tar.gz.part003",
+          "bytes": 510883430,
+          "sha256": "f2bab93f95d19754968bf005372715c0fe5cccbdabfd8485ab6dbf29ba30136c"
+        }
+      ],
+      "uncompressedBytes": 2312198545,
+      "publicNotes": "Visual acceptance pending. Includes 4 of 5 diffusion acquisitions. Other acquisitions are under review."
     }
   ]
 }
