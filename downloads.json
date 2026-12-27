@@ -3637,6 +3637,23 @@
       ],
       "uncompressedBytes": 351758308,
       "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions. Low-b signal estimated with DWguided1vox before motion correction. This may affect FA and MD."
+    },
+    {
+      "animalId": "rodentia-chinchila",
+      "specimenId": "sub-Chinchila1",
+      "assetStem": "rodentia-chinchila--sub-Chinchila1",
+      "sourceFingerprint": "5b9d82652f710187ce5be7dab258f07af8457548fb9cc55b03c88408fb230131",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Chinchila1-5b9d82652f",
+      "assets": [
+        {
+          "name": "rodentia-chinchila--sub-Chinchila1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Chinchila1-5b9d82652f/rodentia-chinchila--sub-Chinchila1.tar.gz",
+          "bytes": 377877845,
+          "sha256": "bd532d66d9cbc5b9028c8f637590c9b154dc9eaacaced9bd9ad9bad201673065"
+        }
+      ],
+      "uncompressedBytes": 377912416,
+      "publicNotes": "Visual acceptance pending. Includes 1 of 2 diffusion acquisitions. Other acquisitions are under review."
     }
   ]
 }
