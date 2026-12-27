@@ -3807,6 +3807,23 @@
       ],
       "uncompressedBytes": 826551892,
       "publicNotes": "Visual acceptance pending. Includes 2 of 2 diffusion acquisitions."
+    },
+    {
+      "animalId": "rodentia-porcupine",
+      "specimenId": "sub-Porcupine1",
+      "assetStem": "rodentia-porcupine--sub-Porcupine1",
+      "sourceFingerprint": "c475faa792ea7e9ac74ac606bdca2573a7248923466cb360d31079edf2b4830c",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Porcupine1-c475faa792",
+      "assets": [
+        {
+          "name": "rodentia-porcupine--sub-Porcupine1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Porcupine1-c475faa792/rodentia-porcupine--sub-Porcupine1.tar.gz",
+          "bytes": 839842954,
+          "sha256": "6a5d126514ea94758ea2dbf0c9457f598ee42154b42f651c154c027375402fdd"
+        }
+      ],
+      "uncompressedBytes": 840885717,
+      "publicNotes": "Visual acceptance pending. Includes 1 of 2 diffusion acquisitions. Other acquisitions are under review."
     }
   ]
 }
