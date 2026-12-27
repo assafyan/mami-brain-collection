@@ -3756,6 +3756,23 @@
       ],
       "uncompressedBytes": 487129005,
       "publicNotes": "Visual acceptance pending. Includes 1 of 2 diffusion acquisitions. Other acquisitions are under review."
+    },
+    {
+      "animalId": "rodentia-capybara",
+      "specimenId": "sub-Capybara1",
+      "assetStem": "rodentia-capybara--sub-Capybara1",
+      "sourceFingerprint": "0def47a4c9b5c2f602b81b70455bbdce6f9398ae0bb287de9fd2356ec6fdee35",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Capybara1-0def47a4c9",
+      "assets": [
+        {
+          "name": "rodentia-capybara--sub-Capybara1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Capybara1-0def47a4c9/rodentia-capybara--sub-Capybara1.tar.gz",
+          "bytes": 768992156,
+          "sha256": "3bd4c52327581c676f19ae6a087bcd8ba80f9b2e081b04dc2297b35aea865da8"
+        }
+      ],
+      "uncompressedBytes": 769084407,
+      "publicNotes": "Visual acceptance pending. Includes 2 of 2 diffusion acquisitions."
     }
   ]
 }
