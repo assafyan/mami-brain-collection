@@ -3722,6 +3722,23 @@
       ],
       "uncompressedBytes": 419631984,
       "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions. Low-b signal estimated with DWguided1vox before motion correction. This may affect FA and MD."
+    },
+    {
+      "animalId": "rodentia-palmsquirrel",
+      "specimenId": "sub-PalmSquirrel1",
+      "assetStem": "rodentia-palmsquirrel--sub-PalmSquirrel1",
+      "sourceFingerprint": "8e4f58cf3b0f0c6df33534f302bb362747b29633952002519c2e96013ab39761",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-PalmSquirrel1-8e4f58cf3b",
+      "assets": [
+        {
+          "name": "rodentia-palmsquirrel--sub-PalmSquirrel1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-PalmSquirrel1-8e4f58cf3b/rodentia-palmsquirrel--sub-PalmSquirrel1.tar.gz",
+          "bytes": 453241074,
+          "sha256": "81f98c97708d8d17ce8d563ae59a0321dcbdfba4926330dd3c646ff1d69c35aa"
+        }
+      ],
+      "uncompressedBytes": 453387715,
+      "publicNotes": "Visual acceptance pending. Includes 1 of 2 diffusion acquisitions. Other acquisitions are under review."
     }
   ]
 }
