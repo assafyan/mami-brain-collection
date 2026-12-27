@@ -3790,6 +3790,23 @@
       ],
       "uncompressedBytes": 787815020,
       "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions. Low-b signal estimated with DWguided1vox before motion correction. This may affect FA and MD."
+    },
+    {
+      "animalId": "rodentia-agouti",
+      "specimenId": "sub-Agouti1",
+      "assetStem": "rodentia-agouti--sub-Agouti1",
+      "sourceFingerprint": "d0445c9c6e01d3f77cb75cc3c78fa86f0ca614010e6816a203621e375f747552",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Agouti1-d0445c9c6e",
+      "assets": [
+        {
+          "name": "rodentia-agouti--sub-Agouti1.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Agouti1-d0445c9c6e/rodentia-agouti--sub-Agouti1.tar.gz",
+          "bytes": 826300482,
+          "sha256": "88483857e370deac223af1a5554ae8e8fd9cc0c92b50e99c76bacb6ea636af1f"
+        }
+      ],
+      "uncompressedBytes": 826551892,
+      "publicNotes": "Visual acceptance pending. Includes 2 of 2 diffusion acquisitions."
     }
   ]
 }
