@@ -3847,6 +3847,29 @@
       ],
       "uncompressedBytes": 948174623,
       "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions."
+    },
+    {
+      "animalId": "rodentia-blindmole",
+      "specimenId": "sub-BlindMole3",
+      "assetStem": "rodentia-blindmole--sub-BlindMole3",
+      "sourceFingerprint": "92b2c2492f3c91d3dc15fa833f34618bd28b353d4cf6f8f16b27779b9de13529",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-BlindMole3-92b2c2492f",
+      "assets": [
+        {
+          "name": "rodentia-blindmole--sub-BlindMole3.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BlindMole3-92b2c2492f/rodentia-blindmole--sub-BlindMole3.tar.gz.part001",
+          "bytes": 900000000,
+          "sha256": "a5dd78f5a2bff94c47e20249458829a33ecece90afd79dd6581538cfb8d00342"
+        },
+        {
+          "name": "rodentia-blindmole--sub-BlindMole3.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BlindMole3-92b2c2492f/rodentia-blindmole--sub-BlindMole3.tar.gz.part002",
+          "bytes": 516687486,
+          "sha256": "c271cec61931105a95bc0589eb6b185728bf325c566998becdde135127005783"
+        }
+      ],
+      "uncompressedBytes": 1421773074,
+      "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions."
     }
   ]
 }
