@@ -3824,6 +3824,29 @@
       ],
       "uncompressedBytes": 840885717,
       "publicNotes": "Visual acceptance pending. Includes 1 of 2 diffusion acquisitions. Other acquisitions are under review."
+    },
+    {
+      "animalId": "rodentia-mara",
+      "specimenId": "sub-Mara1",
+      "assetStem": "rodentia-mara--sub-Mara1",
+      "sourceFingerprint": "40e958f96a6575263b36d50aa9d32d956dc1e9a060bffd57a08891870a654664",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-Mara1-40e958f96a",
+      "assets": [
+        {
+          "name": "rodentia-mara--sub-Mara1.tar.gz.part001",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Mara1-40e958f96a/rodentia-mara--sub-Mara1.tar.gz.part001",
+          "bytes": 900000000,
+          "sha256": "83427becf707a4199f25e203250638f05f5adfd522e05c87e8233b70e09b4340"
+        },
+        {
+          "name": "rodentia-mara--sub-Mara1.tar.gz.part002",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-Mara1-40e958f96a/rodentia-mara--sub-Mara1.tar.gz.part002",
+          "bytes": 48232044,
+          "sha256": "11bc2b87480017ccc80c76b8315e6f74a30fa018d6748b3939e8d88f9a8b8e82"
+        }
+      ],
+      "uncompressedBytes": 948174623,
+      "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions."
     }
   ]
 }
