@@ -3705,6 +3705,23 @@
       ],
       "uncompressedBytes": 404308816,
       "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions. Low-b signal estimated with DWguided1vox before motion correction. This may affect FA and MD."
+    },
+    {
+      "animalId": "rodentia-blindmole",
+      "specimenId": "sub-BlindMole2",
+      "assetStem": "rodentia-blindmole--sub-BlindMole2",
+      "sourceFingerprint": "ba9216e425c080313b70190cff28532b8e6e64d39ebd94dc68c67581547c7f46",
+      "releaseUrl": "https://github.com/assafyan/mami-brain-collection/releases/tag/preview-sub-BlindMole2-ba9216e425",
+      "assets": [
+        {
+          "name": "rodentia-blindmole--sub-BlindMole2.tar.gz",
+          "url": "https://github.com/assafyan/mami-brain-collection/releases/download/preview-sub-BlindMole2-ba9216e425/rodentia-blindmole--sub-BlindMole2.tar.gz",
+          "bytes": 419320839,
+          "sha256": "ab491c50fc62f8b3b7d1433f8c957586fe83b819bf2ea3dd83bfe395e251608e"
+        }
+      ],
+      "uncompressedBytes": 419631984,
+      "publicNotes": "Visual acceptance pending. Includes 1 of 1 diffusion acquisitions. Low-b signal estimated with DWguided1vox before motion correction. This may affect FA and MD."
     }
   ]
 }
